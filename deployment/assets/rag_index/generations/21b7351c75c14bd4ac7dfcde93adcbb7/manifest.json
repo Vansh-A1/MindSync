@@ -1,0 +1,23 @@
+{
+  "corpus": {
+    "passages_sha256": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385",
+    "sources_sha256": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26"
+  },
+  "encoder": {
+    "dimensions": 384,
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "normalize": true,
+    "passage_input": "title-section-text-v1",
+    "pooling": "token-windows-256-overlap16-weighted-mean-v1",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "files": {
+    "embeddings.npy": "c7f65571afdd2d6c12df1534375c1a9841232bf30f62d87babd8cd526efc6e0c",
+    "passages.jsonl": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385"
+  },
+  "shape": [
+    40,
+    384
+  ],
+  "version": 1
+}

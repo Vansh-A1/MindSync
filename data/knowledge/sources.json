@@ -1,0 +1,213 @@
+[
+  {
+    "source_id": "nhs-cbt",
+    "publisher": "NHS",
+    "title": "Self-help CBT techniques",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/",
+    "format": "html",
+    "topics": [
+      "cbt",
+      "thoughts",
+      "wellbeing"
+    ],
+    "verification_status": "verified",
+    "last_checked": "2026-11-16",
+    "licence_notes": "Information from the NHS website, as at 16 November 2026. Text reused under the Open Government Licence v3.0, subject to NHS terms and exclusions. Paragraph wording preserved; selected sections and whitespace normalized. No logos, images or endorsement.",
+    "licence_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+    "selection_notes": "Only listed article sections; navigation, promotional cards and unrelated media omitted. Blocks checked against original downloaded HTML.",
+    "content_selector": "main",
+    "section_allowlist": [
+      "What is CBT?"
+    ],
+    "download_sha256": "f37b3278e9941291fe68d81809d42fe06da9e50a0463227f060c8cffb6597ce7",
+    "download_url": null
+  },
+  {
+    "source_id": "nhs-thoughts",
+    "publisher": "NHS",
+    "title": "Reframing unhelpful thoughts",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts/",
+    "format": "html",
+    "topics": [
+      "unhelpful thoughts",
+      "cbt",
+      "stress"
+    ],
+    "verification_status": "verified",
+    "last_checked": "2026-11-16",
+    "licence_notes": "Information from the NHS website, as at 16 November 2026. Text reused under the Open Government Licence v3.0, subject to NHS terms and exclusions. Paragraph wording preserved; selected sections and whitespace normalized. No logos, images or endorsement.",
+    "licence_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+    "selection_notes": "Only listed article sections; navigation, promotional cards and unrelated media omitted. Blocks checked against original downloaded HTML.",
+    "content_selector": "main",
+    "section_allowlist": [
+      "The cycle of unhelpful thoughts",
+      "Catch it, check it, change it",
+      "1. Know what to look for",
+      "2. Practise catching them",
+      "3. Check your unhelpful thoughts",
+      "4. Change them",
+      "5. Use a thought record to help",
+      "6. Don't worry if you cannot change a thought"
+    ],
+    "download_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+    "download_url": null
+  },
+  {
+    "source_id": "nhs-worries",
+    "publisher": "NHS",
+    "title": "Tackling your worries",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries/",
+    "format": "html",
+    "topics": [
+      "worry",
+      "sleep",
+      "mindfulness"
+    ],
+    "verification_status": "verified",
+    "last_checked": "2026-11-16",
+    "licence_notes": "Information from the NHS website, as at 16 November 2026. Text reused under the Open Government Licence v3.0, subject to NHS terms and exclusions. Paragraph wording preserved; selected sections and whitespace normalized. No logos, images or endorsement.",
+    "licence_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+    "selection_notes": "Only listed article sections; navigation, promotional cards and unrelated media omitted. Blocks checked against original downloaded HTML.",
+    "content_selector": "main",
+    "section_allowlist": [
+      "1. Write them down",
+      "2. Set aside 'worry time'",
+      "3. Do not dwell during the day",
+      "4. Use the 'worry tree'",
+      "5. Make a plan – and carry it out",
+      "6. Accept the worries you cannot control and move on",
+      "7. Focus on the present"
+    ],
+    "download_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+    "download_url": null
+  },
+  {
+    "source_id": "nhs-problems",
+    "publisher": "NHS",
+    "title": "Problem solving",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/problem-solving/",
+    "format": "html",
+    "topics": [
+      "problem solving",
+      "worry",
+      "coping"
+    ],
+    "verification_status": "verified",
+    "last_checked": "2026-11-16",
+    "licence_notes": "Information from the NHS website, as at 16 November 2026. Text reused under the Open Government Licence v3.0, subject to NHS terms and exclusions. Paragraph wording preserved; selected sections and whitespace normalized. No logos, images or endorsement.",
+    "licence_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+    "selection_notes": "Only listed article sections; navigation, promotional cards and unrelated media omitted. Blocks checked against original downloaded HTML.",
+    "content_selector": "main",
+    "section_allowlist": [
+      "1. Focus on your values",
+      "2. Tackle problems with possible solutions first",
+      "3. Set aside time to work through solvable problems",
+      "4. Make a plan",
+      "5. Try 'worry time'",
+      "6. Find time to relax",
+      "7. Review and reflect",
+      "8. Give journaling a go"
+    ],
+    "download_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+    "download_url": null
+  },
+  {
+    "source_id": "nhs-routine",
+    "publisher": "NHS",
+    "title": "Staying on top of things",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/staying-on-top-of-things/",
+    "format": "html",
+    "topics": [
+      "routine",
+      "wellbeing",
+      "setbacks"
+    ],
+    "verification_status": "verified",
+    "last_checked": "2026-11-16",
+    "licence_notes": "Information from the NHS website, as at 16 November 2026. Text reused under the Open Government Licence v3.0, subject to NHS terms and exclusions. Paragraph wording preserved; selected sections and whitespace normalized. No logos, images or endorsement.",
+    "licence_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+    "selection_notes": "Only listed article sections; navigation, promotional cards and unrelated media omitted. Blocks checked against original downloaded HTML.",
+    "content_selector": "main",
+    "section_allowlist": [
+      "1. Find what works for you",
+      "2. Watch out for warning signs",
+      "3. Make sense of setbacks",
+      "4. Know your triggers",
+      "5. Check in regularly",
+      "6. Have everything in one place"
+    ],
+    "download_sha256": "a6efcef81233ccfeee07eb4798f3592ec575c9fd4117577832589fa87980f161",
+    "download_url": null
+  },
+  {
+    "source_id": "nimh-self-care",
+    "publisher": "National Institute of Mental Health",
+    "title": "Caring for Your Mental Health",
+    "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health",
+    "format": "html",
+    "topics": [
+      "self-care",
+      "sleep",
+      "exercise",
+      "professional help"
+    ],
+    "verification_status": "verified",
+    "last_checked": "2026-11-16",
+    "licence_notes": "NIMH website text is public domain unless otherwise noted. Cite the National Institute of Mental Health. Text excerpts only; no images, logos or implied endorsement.",
+    "licence_url": "https://www.nimh.nih.gov/site-info/policies",
+    "selection_notes": "Only listed article sections; navigation, promotional cards and unrelated media omitted. Blocks checked against original downloaded HTML.",
+    "content_selector": "main",
+    "section_allowlist": [
+      "Overview",
+      "How can I take care of my mental health?",
+      "When should I seek professional help?"
+    ],
+    "download_sha256": "982c8a8ae1d32ba88d190721b9c25d0518b113f430be50bf0287165abc152d10",
+    "download_url": null
+  },
+  {
+    "source_id": "who-stress-guide",
+    "publisher": "World Health Organization",
+    "title": "Doing what matters in times of stress: an illustrated guide",
+    "url": "https://www.who.int/publications/i/item/9789240003927",
+    "format": "pdf",
+    "topics": [
+      "stress",
+      "grounding",
+      "unhooking",
+      "values",
+      "kindness",
+      "acceptance"
+    ],
+    "verification_status": "verified",
+    "last_checked": "2026-11-16",
+    "licence_notes": "Doing what matters in times of stress: an illustrated guide. Geneva: World Health Organization; 2020. Licence: CC BY-NC-SA 3.0 IGO. Noncommercial reuse only, attribution and ShareAlike for adaptations. No WHO logo or endorsement. Guide-specific notice verified on physical PDF page 4. Selected text excerpts retain this licence.",
+    "licence_url": "https://www.who.int/about/policies/publishing/copyright",
+    "selection_notes": "Complete summary tools on physical PDF pages 124–128 (printed 122–126). Page means 1-based PDF position. Repeated headings/page numbers, audio-link callouts and two diagram labels omitted; wording otherwise preserved. No illustrations reproduced.",
+    "content_selector": "main",
+    "section_allowlist": [],
+    "download_sha256": "5413685924bf3041a4b1fdd14bcad9a640dac2cf823c6e840ade5862400ef5c2",
+    "download_url": "https://iris.who.int/server/api/core/bitstreams/65bb7c04-5180-4773-a0d8-0d5be2cc35a0/content"
+  },
+  {
+    "source_id": "who-stress-qa",
+    "publisher": "World Health Organization",
+    "title": "Stress — Questions and Answers",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+    "format": "html",
+    "topics": [
+      "stress",
+      "routine",
+      "support"
+    ],
+    "verification_status": "excluded",
+    "last_checked": "2026-11-16",
+    "licence_notes": "Page accessible and inspected, but a page-specific open reuse licence was not established. WHO publication licence must not be assumed to cover all website text. Excluded from the distributable corpus pending permission/terms verification.",
+    "licence_url": "https://www.who.int/about/policies/publishing/copyright",
+    "selection_notes": "Access succeeded; exclusion is a reuse-rights limitation, not an extraction failure.",
+    "content_selector": "main",
+    "section_allowlist": [],
+    "download_sha256": "b08a3d426fe8bc71c8e273ae294ea12373bb991d873bfe8041162d649087c7b0",
+    "download_url": null
+  }
+]

@@ -1,0 +1,310 @@
+{
+  "checked_on": "2026-11-16",
+  "method": "Fetched exact official URLs after robots.txt allowance. Compared normalized blocks against downloaded HTML or selected PDF page text; WHO pages 124–128 also visually inspected. Source provenance check only; no clinical validation.",
+  "records": [
+    {
+      "source_id": "nhs-cbt",
+      "section": "What is CBT?",
+      "page": null,
+      "document_sha256": "f37b3278e9941291fe68d81809d42fe06da9e50a0463227f060c8cffb6597ce7",
+      "section_sha256": "f16c9e9f7793c1b76c3e32491d461420fc0995dc357d514c5d20020c6ffe811b",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "The cycle of unhelpful thoughts",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "8a02998482b0dfd63d008179d28278852eb337fae36e92d546899201f647935a",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "Catch it, check it, change it",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "4666a7898b54448cb6aa7b135634fe8757bf355c2ae50250241922a7f9c6d56b",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "1. Know what to look for",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "4515c19b8fa96ba53044eeb5d70082cc34383fa533a9545a31f24a6eaa6e5ac2",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "2. Practise catching them",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "a75bc3adb79725bccae6ab137d1e68726812f2175528d9c1e6d6a9483310d341",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "3. Check your unhelpful thoughts",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "2d0ea4e1ff8fa58ee31afd1e1687bebb1f43a5c66b076944658ec7fce1048853",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "4. Change them",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "5cf42593fc4f1a2fa9f620a7066165435ffee7681f0957e6a1dee9551be3f763",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "5. Use a thought record to help",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "73938f97f561f7c9d0de2de8c1f4819b74510a884b949f90b1df94193df64f0c",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-thoughts",
+      "section": "6. Don't worry if you cannot change a thought",
+      "page": null,
+      "document_sha256": "88cf99510f7ea1a8ca5bb529452b946f194f5e3d96e4c28fddc27e2d468e1962",
+      "section_sha256": "8aed21fc33e85e1b0c62c5df0c6bbb0ee3ff23fe37ce20213b6047cdecd95af9",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-worries",
+      "section": "1. Write them down",
+      "page": null,
+      "document_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+      "section_sha256": "4d9ff9912b3140f9fb07d1c57d0a8ecfd9bf18feeeeb996c54db85546e99850a",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-worries",
+      "section": "2. Set aside 'worry time'",
+      "page": null,
+      "document_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+      "section_sha256": "314bbabd9a6c62f36d76b9512c7566396b24d4ce9057b68cb479374af65b2ea5",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-worries",
+      "section": "3. Do not dwell during the day",
+      "page": null,
+      "document_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+      "section_sha256": "7b7ebf119da51ee35d209e5fe323ce4266774de1ca536f93b83781d44c5612fb",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-worries",
+      "section": "4. Use the 'worry tree'",
+      "page": null,
+      "document_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+      "section_sha256": "95264375f34c0597db3bc5ac2aab0ffb79da166c7f263f096aaf111eac9a65f1",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-worries",
+      "section": "5. Make a plan – and carry it out",
+      "page": null,
+      "document_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+      "section_sha256": "df0df8bcb2e74ce899a4fec22aed3f329ede05e1af43d955aa73503cb71d8c1d",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-worries",
+      "section": "6. Accept the worries you cannot control and move on",
+      "page": null,
+      "document_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+      "section_sha256": "16bee1ef19535d1276cb9cbdcc50ec2d5ee60a061d56cfc43167d232d5ae5e8c",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-worries",
+      "section": "7. Focus on the present",
+      "page": null,
+      "document_sha256": "d378ff9e5ec6924464c32cca6b7975e81ef1fd42ab7d49b96dd29293688dec77",
+      "section_sha256": "4692796594008eaa4763ccac8fb71be0e0c0abddec267d28d1b2c5a13d627c93",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "1. Focus on your values",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "1c711cc1a806468bfd691899b15f785499ba21888d08f6bb9f12c5d8e6f70f95",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "2. Tackle problems with possible solutions first",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "a34f49b1b8b61b39c3b61034ff44ca139bcd396ce4bf80b911a79ae0a158e99f",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "3. Set aside time to work through solvable problems",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "1846d3390d593859304cbf19741e9fb9c76bc688f0a4515db24ad45d9195ae74",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "4. Make a plan",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "1e36205e35af2e357fc750bc2adf7962cd290a6208a4b251b31832bb33353977",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "5. Try 'worry time'",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "9579d41a0f2522ee262699a7f002216c046b4f02f3ba47332d093ab92bae2bfc",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "6. Find time to relax",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "92a89e2d886c3bac424444884f48e84ae5148789ac61c053d7b7d6eb5cf3979f",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "7. Review and reflect",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "b276f881ba97001db037ec18a2a22233480d3429b94a5209848fe995191ac120",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-problems",
+      "section": "8. Give journaling a go",
+      "page": null,
+      "document_sha256": "6e9e14ca791743922b223334b3149b5718386b0ede6f916dc8da31cf1a5dd515",
+      "section_sha256": "0ab5854124eef61af02876dce45562e704e4a95d76bf13a6ae52653b7d3fd25b",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-routine",
+      "section": "1. Find what works for you",
+      "page": null,
+      "document_sha256": "a6efcef81233ccfeee07eb4798f3592ec575c9fd4117577832589fa87980f161",
+      "section_sha256": "7127efc6f910c7a39ee565ce1a0e43d02684a9de0d9b79f3f5d841d388b04b56",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-routine",
+      "section": "2. Watch out for warning signs",
+      "page": null,
+      "document_sha256": "a6efcef81233ccfeee07eb4798f3592ec575c9fd4117577832589fa87980f161",
+      "section_sha256": "6aa1001630624c0974ad63947ec5226668f7463e065a0fee27fa5a7979446c39",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-routine",
+      "section": "3. Make sense of setbacks",
+      "page": null,
+      "document_sha256": "a6efcef81233ccfeee07eb4798f3592ec575c9fd4117577832589fa87980f161",
+      "section_sha256": "30890088c1a12e07bcdf8cd1e26df94ecce4a8035c41b27afdae86c9ae90372a",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-routine",
+      "section": "4. Know your triggers",
+      "page": null,
+      "document_sha256": "a6efcef81233ccfeee07eb4798f3592ec575c9fd4117577832589fa87980f161",
+      "section_sha256": "4cc7008d636d6772e5051c7919401ed051ccdce4800c8e225deedffdcbcef913",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-routine",
+      "section": "5. Check in regularly",
+      "page": null,
+      "document_sha256": "a6efcef81233ccfeee07eb4798f3592ec575c9fd4117577832589fa87980f161",
+      "section_sha256": "5fffa40b186aecc07f958209276bdba1b45c445b50c9e9e8ac28b10fccab7665",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nhs-routine",
+      "section": "6. Have everything in one place",
+      "page": null,
+      "document_sha256": "a6efcef81233ccfeee07eb4798f3592ec575c9fd4117577832589fa87980f161",
+      "section_sha256": "34eff76eb94f05cf695ffe6f4cf4681ad6fb606f6dc892a0970dcf2c2d2e1409",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nimh-self-care",
+      "section": "Overview",
+      "page": null,
+      "document_sha256": "982c8a8ae1d32ba88d190721b9c25d0518b113f430be50bf0287165abc152d10",
+      "section_sha256": "490652cd279fdfd10dedc1f406a60ca13e08f3889ad4c47872bd479f9b48835d",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nimh-self-care",
+      "section": "How can I take care of my mental health?",
+      "page": null,
+      "document_sha256": "982c8a8ae1d32ba88d190721b9c25d0518b113f430be50bf0287165abc152d10",
+      "section_sha256": "f9981e11b26568bfe2fe65a39c68885a55c2a98e36e0d29a4e74deb1650cf5d1",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "nimh-self-care",
+      "section": "When should I seek professional help?",
+      "page": null,
+      "document_sha256": "982c8a8ae1d32ba88d190721b9c25d0518b113f430be50bf0287165abc152d10",
+      "section_sha256": "c399cbae354f251d7af741b6cc4eb028d0a6cae82c03deefe218b31ea092f7e2",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "who-stress-guide",
+      "section": "Tool 1: GROUNDING",
+      "page": 124,
+      "document_sha256": "5413685924bf3041a4b1fdd14bcad9a640dac2cf823c6e840ade5862400ef5c2",
+      "section_sha256": "c1ed868495263322656c5a0c478b4ec073c9ab9ec6ad0714b441a8ef8d7bb70e",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "who-stress-guide",
+      "section": "Tool 2: UNHOOKING",
+      "page": 125,
+      "document_sha256": "5413685924bf3041a4b1fdd14bcad9a640dac2cf823c6e840ade5862400ef5c2",
+      "section_sha256": "8b84ae843382f268bc8493d02bfddabef5de0bc6b4eaca5a7dc1dfef1d4426c6",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "who-stress-guide",
+      "section": "Tool 3: ACTING ON YOUR VALUES",
+      "page": 126,
+      "document_sha256": "5413685924bf3041a4b1fdd14bcad9a640dac2cf823c6e840ade5862400ef5c2",
+      "section_sha256": "23f03fe92700de71eee45b0012f59e0cf5da6a724c5fd8336183cd0e3675d326",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "who-stress-guide",
+      "section": "Tool 4: BEING KIND",
+      "page": 127,
+      "document_sha256": "5413685924bf3041a4b1fdd14bcad9a640dac2cf823c6e840ade5862400ef5c2",
+      "section_sha256": "d8e6eb85afae964fc6dcffcdf5c19fdebccdd711f202cb1e0e1fd0e4561a4c59",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    },
+    {
+      "source_id": "who-stress-guide",
+      "section": "Tool 5: MAKING ROOM",
+      "page": 128,
+      "document_sha256": "5413685924bf3041a4b1fdd14bcad9a640dac2cf823c6e840ade5862400ef5c2",
+      "section_sha256": "0e4eea05b9175080d608d42b4395cf043fdd644199c98ee27d387765dc5b7c26",
+      "verification": "every normalized block is an exact substring of the downloaded official document"
+    }
+  ]
+}

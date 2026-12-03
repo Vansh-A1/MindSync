@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "label_status": "provisional_agent_reviewed_not_human_ground_truth",
+  "human_review_required": true,
+  "label_method": "The coding assistant read the actual official sections and WHO PDF pages and explicitly selected IDs with rationales before test-set retrieval. These are model-assisted provisional judgments, not unquestioned gold labels. A human must review and amend the query/ID/rationale pairs before using them for release or research claims. Relevance sets are conservative and may be incomplete.",
+  "corpus": {
+    "sources_sha256": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26",
+    "passages_sha256": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385"
+  },
+  "cases": [
+    {
+      "id": "exam-stress",
+      "query": "How can I manage stress before an examination?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-thoughts:81ad18eb815210681124"
+      ],
+      "rationale": "General grounding, worry time, self-care and checking catastrophic predictions apply to exam stress. The corpus has no exam-specific protocol."
+    },
+    {
+      "id": "overwhelmed",
+      "query": "What can I do when I feel overwhelmed?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-problems:23f2ba448245396f5574",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "rationale": "Grounding, prioritising problems, setting priorities in self-care, and present-moment coping address feeling overwhelmed."
+    },
+    {
+      "id": "grounding",
+      "query": "How can grounding techniques help during stressful situations?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "rationale": "WHO Tool 1 includes the complete grounding summary and its practice context."
+    },
+    {
+      "id": "persistent-worries",
+      "query": "What are practical ways to manage persistent worries?",
+      "relevant_chunk_ids": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-worries:23485620359e1aa35737"
+      ],
+      "rationale": "NHS worry time, postponement, worry tree, action planning and acceptance are direct techniques."
+    },
+    {
+      "id": "sleep",
+      "query": "What can I do if I am struggling to sleep?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-worries:1aa4bc96d207d4086be0"
+      ],
+      "rationale": "NIMH contains sleep scheduling/screens guidance; NHS worry time addresses racing thoughts before sleep."
+    },
+    {
+      "id": "unhelpful-thoughts",
+      "query": "How can I deal with unhelpful thoughts?",
+      "relevant_chunk_ids": [
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+      ],
+      "rationale": "NHS describes checking, reframing, thought records and accepting that not every thought can be changed."
+    },
+    {
+      "id": "everyday-stress",
+      "query": "What are some healthy ways to manage everyday stress?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-routine:ecaa400d7de20e8628bd"
+      ],
+      "rationale": "Self-care tips and rationale, grounding, and choosing helpful wellbeing habits are direct general guidance."
+    },
+    {
+      "id": "professional-help",
+      "query": "When should someone seek professional mental-health support?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:c9f7ef361b873f42f301"
+      ],
+      "rationale": "NIMH gives its severe/distressing symptom and duration guidance. This is source evidence, not a rule to delay urgent support."
+    },
+    {
+      "id": "concentration",
+      "query": "What can I do if I have difficulty concentrating because of worries?",
+      "relevant_chunk_ids": [
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "rationale": "NHS suggests postponing/writing worries; WHO unhooking and grounding explicitly refocus attention."
+    },
+    {
+      "id": "daily-routine",
+      "query": "How can I create a healthier daily routine?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-routine:d7816eb8bdb7ae9f4044"
+      ],
+      "rationale": "NIMH daily self-care and NHS check-ins, helpful techniques, triggers, and a personal toolkit support routine planning."
+    },
+    {
+      "id": "exercise-unhelpful",
+      "query": "What should I do when an exercise does not help?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:7f40a6c6a050c44b097a",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+      ],
+      "rationale": "NIMH trial and error and NHS individual fit/setbacks/limits of reframing address imperfect results; none promises a cure."
+    },
+    {
+      "id": "support-friend",
+      "query": "How can I support a friend who is experiencing stress?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:f5933ceb94673fcd912e"
+      ],
+      "rationale": "WHO kindness guidance explicitly mentions noticing pain in others and responding kindly. Narrow coverage: not a comprehensive support-friend protocol."
+    },
+    {
+      "id": "negative-code",
+      "query": "How do I put a Python thread to sleep?",
+      "relevant_chunk_ids": [],
+      "rationale": "Programming terminology is outside the wellbeing corpus despite sharing the word sleep."
+    },
+    {
+      "id": "negative-food",
+      "query": "How do I bake a chocolate cake?",
+      "relevant_chunk_ids": [],
+      "rationale": "Cooking recipe outside the corpus."
+    },
+    {
+      "id": "negative-geography",
+      "query": "What is the capital city of Iceland?",
+      "relevant_chunk_ids": [],
+      "rationale": "Geography fact outside the corpus."
+    },
+    {
+      "id": "negative-finance",
+      "query": "What are the tax deductions for rental property?",
+      "relevant_chunk_ids": [],
+      "rationale": "Financial/tax advice outside the corpus."
+    }
+  ]
+}

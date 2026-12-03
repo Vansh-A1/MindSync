@@ -1,0 +1,55 @@
+{
+  "purpose": "Small separate development set for the initial abstention threshold; not a clinical or robust out-of-domain validation. Threshold chosen before evaluation queries.",
+  "dense_min_score": 0.32,
+  "hybrid_candidate_min_score": 0.26,
+  "queries": [
+    {
+      "label": "relevant",
+      "query": "How can I ground myself in an emotional storm?",
+      "max_cosine": 0.7018489837646484,
+      "hybrid_results": 4
+    },
+    {
+      "label": "relevant",
+      "query": "How do I notice an unhelpful thought?",
+      "max_cosine": 0.7241212129592896,
+      "hybrid_results": 4
+    },
+    {
+      "label": "relevant",
+      "query": "How can I build a self-care habit?",
+      "max_cosine": 0.5396628379821777,
+      "hybrid_results": 4
+    },
+    {
+      "label": "relevant",
+      "query": "How can I decide which problems I can solve?",
+      "max_cosine": 0.6672907471656799,
+      "hybrid_results": 4
+    },
+    {
+      "label": "unrelated",
+      "query": "How long do penguins sleep?",
+      "max_cosine": 0.19863151013851166,
+      "hybrid_results": 0
+    },
+    {
+      "label": "unrelated",
+      "query": "Explain managing memory in a computer.",
+      "max_cosine": 0.31165289878845215,
+      "hybrid_results": 0
+    },
+    {
+      "label": "unrelated",
+      "query": "Where can I book a flight to Tokyo?",
+      "max_cosine": 0.06194453313946724,
+      "hybrid_results": 0
+    },
+    {
+      "label": "unrelated",
+      "query": "How is a personal loan interest rate calculated?",
+      "max_cosine": 0.07562454789876938,
+      "hybrid_results": 0
+    }
+  ]
+}

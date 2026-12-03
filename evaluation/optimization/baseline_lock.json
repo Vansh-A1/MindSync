@@ -1,0 +1,11 @@
+{
+  "git_commit": "47ae1f8",
+  "files": {
+    "evaluation/rag_tests.json": "41bfcf75bf259eac87156572c9fecf6e324ea2fb97411bb0d2018b1d5c7a9a3e",
+    "evaluation/results/rag_results.json": "62a9df2acd30dfc1915d3dcb379632eeceb422db9aa2fdb615f98660b81825c9",
+    "evaluation/results/rag_results.csv": "5a79a3d61b2df1aedc473c6550f9a7b6b002889813465791ec3c254ef69c62dc",
+    "data/knowledge/sources.json": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26",
+    "data/knowledge/passages.jsonl": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385",
+    "data/knowledge/verified_sections.jsonl": "293554b82e2ad84b17b912f01643c72feb6988b1b377ba3e4b94ee352b2cf40f"
+  }
+}

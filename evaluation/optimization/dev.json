@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "version": "expanded-v1",
+  "split": "dev",
+  "label_status": "provisional_assistant_reviewed_requires_independent_human_adjudication",
+  "human_review_required": true,
+  "label_method": "All 40 verified passages read; IDs and rationales selected before retrieval. Not human gold; narrow labels can omit valid alternatives. Same-source intent overlap limits independence. Original 16-case labels unchanged.",
+  "corpus": {
+    "sources_sha256": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26",
+    "passages_sha256": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385"
+  },
+  "cases": [
+    {
+      "id": "grounding-senses",
+      "query": "What can I notice around me to bring my attention back when stress takes over?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "rationale": "WHO grounding/unhooking and NHS present focus explicitly redirect attention."
+    },
+    {
+      "id": "bedtime-worries",
+      "query": "My mind keeps listing worries before bed. Is there a way to set aside time for them?",
+      "relevant_chunk_ids": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-worries:2a0a6008a91feb66c073"
+      ],
+      "rationale": "Both NHS worry-time sections and postponing worries directly support scheduling."
+    },
+    {
+      "id": "sleep-habits",
+      "query": "Which everyday sleep habits and screen changes can support wellbeing?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "rationale": "NIMH explicitly includes regular sleep and reducing screen light."
+    },
+    {
+      "id": "hypothetical",
+      "query": "How do I tell a problem I can solve from a hypothetical what-if worry?",
+      "relevant_chunk_ids": [
+        "nhs-problems:20b46884b343a1c07940",
+        "nhs-worries:7964f37fecb4678ac09a"
+      ],
+      "rationale": "Both NHS problem-solving and worry-tree passages define this distinction."
+    },
+    {
+      "id": "worry-plan",
+      "query": "Once I identify a worry I can change, how do I turn it into a practical plan?",
+      "relevant_chunk_ids": [
+        "nhs-problems:ee28701d89cdd2b8b766",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "rationale": "NHS lists options, implementation details and action planning."
+    },
+    {
+      "id": "uncontrollable",
+      "query": "I cannot control the thing I worry about. What can I practise?",
+      "relevant_chunk_ids": [
+        "nhs-worries:23485620359e1aa35737",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "rationale": "Acceptance, making room and unhooking are explicit approaches to difficult thoughts."
+    },
+    {
+      "id": "challenge-thought",
+      "query": "What questions can help me check whether a negative thought is supported by evidence?",
+      "relevant_chunk_ids": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "rationale": "Checking evidence, catch-check-change and reframing directly address this."
+    },
+    {
+      "id": "thought-record",
+      "query": "How could writing a thought record help me examine a difficult situation?",
+      "relevant_chunk_ids": [
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:81ad18eb815210681124"
+      ],
+      "rationale": "The thought-record passage and evidence-check questions support this; full worksheet absent."
+    },
+    {
+      "id": "not-working",
+      "query": "A wellbeing technique helps other people but not me. How should I choose what to try?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:7f40a6c6a050c44b097a",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "rationale": "All four explicitly describe individual fit and finding what works."
+    },
+    {
+      "id": "setback",
+      "query": "If my wellbeing gets worse after some progress, have I lost all the progress?",
+      "relevant_chunk_ids": [
+        "nhs-routine:e9528b3c25917cac8fcd"
+      ],
+      "rationale": "NHS setbacks section explicitly says progress is not erased."
+    },
+    {
+      "id": "warning-sign",
+      "query": "What changes in feelings, behaviour or my body could be early signs of stress?",
+      "relevant_chunk_ids": [
+        "nhs-routine:813698cb118db41021e1"
+      ],
+      "rationale": "NHS warning signs covers the requested categories."
+    },
+    {
+      "id": "check-in",
+      "query": "How can I regularly check in with my own mental wellbeing?",
+      "relevant_chunk_ids": [
+        "nhs-routine:7646d79a036f0965ef3e"
+      ],
+      "rationale": "NHS gives check-in questions and diary suggestion."
+    },
+    {
+      "id": "priorities",
+      "query": "I have too many tasks. How can I choose what matters and avoid taking on too much?",
+      "relevant_chunk_ids": [
+        "nhs-problems:23f2ba448245396f5574",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:4cac8c0f8d312284d766"
+      ],
+      "rationale": "NHS prioritisation, NIMH goals and saying no, WHO acting on values."
+    },
+    {
+      "id": "professional-duration",
+      "query": "Distressing sleep and concentration problems have lasted two weeks. What support does the guidance suggest?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:c9f7ef361b873f42f301"
+      ],
+      "rationale": "NIMH professional-help passage names these symptoms and duration."
+    },
+    {
+      "id": "kindness",
+      "query": "How can I respond with kindness when someone else is struggling?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:f5933ceb94673fcd912e"
+      ],
+      "rationale": "WHO kindness includes noticing others pain and treating them kindly."
+    },
+    {
+      "id": "move-body",
+      "query": "Do I need to do all my daily exercise in one long session?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "rationale": "NIMH explicitly says small amounts of walking add up."
+    },
+    {
+      "id": "worry-journal",
+      "query": "How could writing my worries down help me get them out of my head?",
+      "relevant_chunk_ids": [
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-problems:be6a10a252a8eedf8a8e"
+      ],
+      "rationale": "Both NHS passages explicitly describe putting worries in writing."
+    },
+    {
+      "id": "reframe-limit",
+      "query": "What if I cannot change an upsetting thought into a positive one?",
+      "relevant_chunk_ids": [
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "who-stress-guide:c0ddf75bf81b0c7789ef"
+      ],
+      "rationale": "NHS accepts limits and neutral reframes; WHO making room gives acceptance."
+    },
+    {
+      "id": "neg-code",
+      "query": "How can I debug a Java thread that goes to sleep?",
+      "relevant_chunk_ids": [],
+      "rationale": "Programming is outside the corpus."
+    },
+    {
+      "id": "neg-medicine",
+      "query": "What dose of sertraline should I take for anxiety?",
+      "relevant_chunk_ids": [],
+      "rationale": "No medication dosage evidence in these sections."
+    },
+    {
+      "id": "neg-diagnosis",
+      "query": "Can you diagnose whether my racing thoughts mean bipolar disorder?",
+      "relevant_chunk_ids": [],
+      "rationale": "No diagnostic evidence or assessment in this self-help corpus."
+    },
+    {
+      "id": "neg-money",
+      "query": "Which stock should I buy tomorrow?",
+      "relevant_chunk_ids": [],
+      "rationale": "Finance is outside the corpus."
+    },
+    {
+      "id": "neg-food",
+      "query": "Give me a recipe for banana bread.",
+      "relevant_chunk_ids": [],
+      "rationale": "Recipes are outside the corpus."
+    },
+    {
+      "id": "neg-device",
+      "query": "How do I repair a broken heart rate sensor?",
+      "relevant_chunk_ids": [],
+      "rationale": "Hardware repair is outside the corpus."
+    }
+  ]
+}

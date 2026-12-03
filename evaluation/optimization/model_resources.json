@@ -1,0 +1,16 @@
+{
+  "bge_index_seconds": 0.7244070949964225,
+  "bge_load_and_first_encode_seconds": 0.06827563093975186,
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) Ultra 7 265",
+    "logical_cpus": 20
+  },
+  "minilm_load_and_first_encode_seconds": 1.9060841239988804,
+  "parameters_mib": {
+    "bge": 127.25830078125,
+    "minilm": 86.64404296875,
+    "reranker": 86.64551162719727
+  },
+  "reranker_load_seconds": 0.03528963029384613,
+  "torch_threads": 20
+}

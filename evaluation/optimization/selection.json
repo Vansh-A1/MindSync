@@ -1,0 +1,41 @@
+{
+  "config": {
+    "candidate_depth": 20,
+    "dense_min_score": 0.0,
+    "dense_weight": 0.6,
+    "hybrid_candidate_min_score": null,
+    "lexical_weight": 0.4,
+    "normalize": false,
+    "rerank_candidates": 20,
+    "rerank_failure": "fallback",
+    "rerank_min_score": -9.0,
+    "rrf_constant": 60
+  },
+  "corpus": {
+    "passages_sha256": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385",
+    "sources_sha256": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26"
+  },
+  "dev_report_sha256": "91a71c11d10e3bdf973c71313c1168cf340eccd31dbbf1450ddb006de2c20e74",
+  "dev_sha256": "d0db0dca47e117b1f958f16c41b7de15c0af5f2ce7545112b7142f512327fbdd",
+  "encoder": {
+    "dimensions": 384,
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "normalize": true,
+    "passage_input": "title-section-text-v1",
+    "pooling": "token-windows-256-overlap16-weighted-mean-v1",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "experiment": "E5b_broad_rerank_filtered",
+  "heldout_accessed": false,
+  "heldout_sha256": "c9c8c7e448f8d70b7d43b66e5cbeb2808b3ab67361db915f1cfb01a351234fbd",
+  "objective": "Ranking objective applied after development-only query-detection calibration; all four calibrated candidates achieve zero false accept/reject on dev.",
+  "recommendation": "Opt-in advanced profile pending independent human label review; retain legacy low-latency fallback.",
+  "reranker": {
+    "activation": "identity-logits",
+    "long_passages": "512-token-pair-windows-overlap32-max-v1",
+    "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "pair_input": "query-title-section-text-v1",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "selection_version": 1
+}

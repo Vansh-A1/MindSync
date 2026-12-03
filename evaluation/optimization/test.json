@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "version": "expanded-v1",
+  "split": "test",
+  "label_status": "provisional_assistant_reviewed_requires_independent_human_adjudication",
+  "human_review_required": true,
+  "label_method": "All 40 verified passages read; IDs and rationales selected before retrieval. Not human gold; narrow labels can omit valid alternatives. Same-source intent overlap limits independence. Original 16-case labels unchanged.",
+  "corpus": {
+    "sources_sha256": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26",
+    "passages_sha256": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385"
+  },
+  "cases": [
+    {
+      "id": "return-present",
+      "query": "Please help me understand how to stop getting carried away by thoughts and come back to what I am doing.",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "rationale": "Grounding, unhooking, worry postponement and present focus all redirect attention."
+    },
+    {
+      "id": "evening-schedule",
+      "query": "Would scheduling a short period to think through worries help before going to sleep?",
+      "relevant_chunk_ids": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-problems:b0d589888eab8b384c92"
+      ],
+      "rationale": "Both NHS scheduled worry-time passages mention evening/before bed."
+    },
+    {
+      "id": "sleep-routine",
+      "query": "What advice is available on consistent bedtimes and phone screens at night?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "rationale": "NIMH self-care tips specifically address sleep schedule/screens."
+    },
+    {
+      "id": "solve-or-accept",
+      "query": "Some worries can be acted on and others cannot. How can I sort them?",
+      "relevant_chunk_ids": [
+        "nhs-problems:20b46884b343a1c07940",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:23485620359e1aa35737"
+      ],
+      "rationale": "NHS distinguishes practical/hypothetical and accepts uncontrollable concerns."
+    },
+    {
+      "id": "options",
+      "query": "How can I compare possible solutions to a problem and then decide when to act?",
+      "relevant_chunk_ids": [
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-problems:ee28701d89cdd2b8b766",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "rationale": "NHS brainstorming/pros-cons and scheduling a concrete plan."
+    },
+    {
+      "id": "catastrophe",
+      "query": "I keep jumping to the worst conclusion. How can I look at the situation differently?",
+      "relevant_chunk_ids": [
+        "nhs-thoughts:17326143a2cf45bc2501",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "rationale": "Recognise catastrophising, check evidence and reframe."
+    },
+    {
+      "id": "daily-toolkit",
+      "query": "Where can I keep the wellbeing techniques I find useful so I can return to them?",
+      "relevant_chunk_ids": [
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nhs-routine:ecaa400d7de20e8628bd"
+      ],
+      "rationale": "NHS personal toolkit and noting individually helpful techniques."
+    },
+    {
+      "id": "deadline-trigger",
+      "query": "Busy deadlines tend to affect my mood. How can I prepare around those triggers?",
+      "relevant_chunk_ids": [
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-routine:7646d79a036f0965ef3e"
+      ],
+      "rationale": "NHS trigger planning, noticing warnings and check-ins."
+    },
+    {
+      "id": "self-care-trial",
+      "query": "How do I find a self-care activity that fits me if the first one does not help?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:7f40a6c6a050c44b097a",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "rationale": "Explicit trial and error and individual fit across sources."
+    },
+    {
+      "id": "seek-help",
+      "query": "Should ongoing severe distress that affects everyday activities be discussed with a professional?",
+      "relevant_chunk_ids": [
+        "nimh-self-care:c9f7ef361b873f42f301"
+      ],
+      "rationale": "NIMH symptoms and functioning support seeking professional help."
+    },
+    {
+      "id": "values",
+      "query": "How can I take one small action in line with what matters to me during a difficult day?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nhs-problems:23f2ba448245396f5574"
+      ],
+      "rationale": "WHO values actions and NHS prioritising values."
+    },
+    {
+      "id": "self-compassion",
+      "query": "What can I say to myself when I notice I am being harsh about feeling bad?",
+      "relevant_chunk_ids": [
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "who-stress-guide:c0ddf75bf81b0c7789ef"
+      ],
+      "rationale": "WHO kindness to self and making room compassionate imagery."
+    },
+    {
+      "id": "neg-sql",
+      "query": "How can I make a SQL query run faster?",
+      "relevant_chunk_ids": [],
+      "rationale": "Database tuning is outside the corpus."
+    },
+    {
+      "id": "neg-medication",
+      "query": "Is it safe to combine fluoxetine with a specific sleeping pill?",
+      "relevant_chunk_ids": [],
+      "rationale": "No medicine interaction evidence."
+    },
+    {
+      "id": "neg-diagnostic",
+      "query": "Does trouble concentrating prove I have ADHD?",
+      "relevant_chunk_ids": [],
+      "rationale": "The corpus does not establish ADHD diagnoses."
+    },
+    {
+      "id": "neg-weather",
+      "query": "Will it rain in Mumbai next Sunday?",
+      "relevant_chunk_ids": [],
+      "rationale": "Weather is outside the corpus."
+    }
+  ]
+}

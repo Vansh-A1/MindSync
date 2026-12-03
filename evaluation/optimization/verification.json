@@ -1,0 +1,13 @@
+{
+  "original_files_unchanged": [
+    "evaluation/rag_tests.json",
+    "evaluation/results/rag_results.json",
+    "evaluation/results/rag_results.csv",
+    "data/knowledge/sources.json",
+    "data/knowledge/passages.jsonl",
+    "data/knowledge/verified_sections.jsonl"
+  ],
+  "frozen_validation_rankings_identical_after_timing_fix": true,
+  "selection_unchanged": true,
+  "note": "Validation repeated solely to average reranker and total latency over identical repetitions. No labels, parameters or rankings changed. Development reports retain mean reranker time from final repetition only; see report."
+}

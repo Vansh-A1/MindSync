@@ -9,3 +9,22 @@ dist/
 runtime/
 *.db
 *.db-*
+
+# Local hosting credentials
+.streamlit/secrets.toml
+
+# Local tooling, generated previews and transfer packages
+.ruff_cache/
+.codex-attachments/
+.codex-build/
+.chart-data-*/
+.impeccable/review/
+tmp/
+output/
+MindSync-Laptop-Ready.zip*
+
+# Local credentials and encryption keys
+.env.*
+!.env.example
+*.key
+*.pem

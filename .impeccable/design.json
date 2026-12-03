@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-24T16:54:47.051088Z",
+  "title": "Design System: MindSync AI",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15.00% 0.02834 58.86)",
+          "oklch(26.43% 0.02834 58.86)",
+          "oklch(37.86% 0.02834 58.86)",
+          "oklch(49.29% 0.02834 58.86)",
+          "oklch(60.71% 0.02834 58.86)",
+          "oklch(72.14% 0.02834 58.86)",
+          "oklch(83.57% 0.02834 58.86)",
+          "oklch(95.00% 0.02834 58.86)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Accent Hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.02252 58.86)",
+          "oklch(26.43% 0.02252 58.86)",
+          "oklch(37.86% 0.02252 58.86)",
+          "oklch(49.29% 0.02252 58.86)",
+          "oklch(60.71% 0.02252 58.86)",
+          "oklch(72.14% 0.02252 58.86)",
+          "oklch(83.57% 0.02252 58.86)",
+          "oklch(95.00% 0.02252 58.86)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.01469 54.01)",
+          "oklch(26.43% 0.01469 54.01)",
+          "oklch(37.86% 0.01469 54.01)",
+          "oklch(49.29% 0.01469 54.01)",
+          "oklch(60.71% 0.01469 54.01)",
+          "oklch(72.14% 0.01469 54.01)",
+          "oklch(83.57% 0.01469 54.01)",
+          "oklch(95.00% 0.01469 54.01)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15.00% 0.01677 57.34)",
+          "oklch(26.43% 0.01677 57.34)",
+          "oklch(37.86% 0.01677 57.34)",
+          "oklch(49.29% 0.01677 57.34)",
+          "oklch(60.71% 0.01677 57.34)",
+          "oklch(72.14% 0.01677 57.34)",
+          "oklch(83.57% 0.01677 57.34)",
+          "oklch(95.00% 0.01677 57.34)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "tonalRamp": [
+          "oklch(15.00% 0.00411 91.45)",
+          "oklch(26.43% 0.00411 91.45)",
+          "oklch(37.86% 0.00411 91.45)",
+          "oklch(49.29% 0.00411 91.45)",
+          "oklch(60.71% 0.00411 91.45)",
+          "oklch(72.14% 0.00411 91.45)",
+          "oklch(83.57% 0.00411 91.45)",
+          "oklch(95.00% 0.00411 91.45)"
+        ]
+      },
+      "sidebar": {
+        "role": "neutral",
+        "displayName": "Sidebar",
+        "tonalRamp": [
+          "oklch(15.00% 0.00742 80.72)",
+          "oklch(26.43% 0.00742 80.72)",
+          "oklch(37.86% 0.00742 80.72)",
+          "oklch(49.29% 0.00742 80.72)",
+          "oklch(60.71% 0.00742 80.72)",
+          "oklch(72.14% 0.00742 80.72)",
+          "oklch(83.57% 0.00742 80.72)",
+          "oklch(95.00% 0.00742 80.72)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(15.00% 0.00450 78.30)",
+          "oklch(26.43% 0.00450 78.30)",
+          "oklch(37.86% 0.00450 78.30)",
+          "oklch(49.29% 0.00450 78.30)",
+          "oklch(60.71% 0.00450 78.30)",
+          "oklch(72.14% 0.00450 78.30)",
+          "oklch(83.57% 0.00450 78.30)",
+          "oklch(95.00% 0.00450 78.30)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15.00% 0.01153 71.89)",
+          "oklch(26.43% 0.01153 71.89)",
+          "oklch(37.86% 0.01153 71.89)",
+          "oklch(49.29% 0.01153 71.89)",
+          "oklch(60.71% 0.01153 71.89)",
+          "oklch(72.14% 0.01153 71.89)",
+          "oklch(83.57% 0.01153 71.89)",
+          "oklch(95.00% 0.01153 71.89)"
+        ]
+      },
+      "selected": {
+        "role": "neutral",
+        "displayName": "Selected",
+        "tonalRamp": [
+          "oklch(15.00% 0.01264 75.36)",
+          "oklch(26.43% 0.01264 75.36)",
+          "oklch(37.86% 0.01264 75.36)",
+          "oklch(49.29% 0.01264 75.36)",
+          "oklch(60.71% 0.01264 75.36)",
+          "oklch(72.14% 0.01264 75.36)",
+          "oklch(83.57% 0.01264 75.36)",
+          "oklch(95.00% 0.01264 75.36)"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.01260 75.36)",
+          "oklch(26.43% 0.01260 75.36)",
+          "oklch(37.86% 0.01260 75.36)",
+          "oklch(49.29% 0.01260 75.36)",
+          "oklch(60.71% 0.01260 75.36)",
+          "oklch(72.14% 0.01260 75.36)",
+          "oklch(83.57% 0.01260 75.36)",
+          "oklch(95.00% 0.01260 75.36)"
+        ]
+      },
+      "on-primary": {
+        "role": "neutral",
+        "displayName": "On Primary",
+        "tonalRamp": [
+          "oklch(15.00% 0.00569 84.57)",
+          "oklch(26.43% 0.00569 84.57)",
+          "oklch(37.86% 0.00569 84.57)",
+          "oklch(49.29% 0.00569 84.57)",
+          "oklch(60.71% 0.00569 84.57)",
+          "oklch(72.14% 0.00569 84.57)",
+          "oklch(83.57% 0.00569 84.57)",
+          "oklch(95.00% 0.00569 84.57)"
+        ]
+      },
+      "user-message": {
+        "role": "neutral",
+        "displayName": "User Message",
+        "tonalRamp": [
+          "oklch(15.00% 0.01254 75.36)",
+          "oklch(26.43% 0.01254 75.36)",
+          "oklch(37.86% 0.01254 75.36)",
+          "oklch(49.29% 0.01254 75.36)",
+          "oklch(60.71% 0.01254 75.36)",
+          "oklch(72.14% 0.01254 75.36)",
+          "oklch(83.57% 0.01254 75.36)",
+          "oklch(95.00% 0.01254 75.36)"
+        ]
+      },
+      "composer-border": {
+        "role": "neutral",
+        "displayName": "Composer Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.01802 73.05)",
+          "oklch(26.43% 0.01802 73.05)",
+          "oklch(37.86% 0.01802 73.05)",
+          "oklch(49.29% 0.01802 73.05)",
+          "oklch(60.71% 0.01802 73.05)",
+          "oklch(72.14% 0.01802 73.05)",
+          "oklch(83.57% 0.01802 73.05)",
+          "oklch(95.00% 0.01802 73.05)"
+        ]
+      },
+      "composer-focus": {
+        "role": "neutral",
+        "displayName": "Composer Focus",
+        "tonalRamp": [
+          "oklch(15.00% 0.03385 67.17)",
+          "oklch(26.43% 0.03385 67.17)",
+          "oklch(37.86% 0.03385 67.17)",
+          "oklch(49.29% 0.03385 67.17)",
+          "oklch(60.71% 0.03385 67.17)",
+          "oklch(72.14% 0.03385 67.17)",
+          "oklch(83.57% 0.03385 67.17)",
+          "oklch(95.00% 0.03385 67.17)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.02102 62.81)",
+          "oklch(26.43% 0.02102 62.81)",
+          "oklch(37.86% 0.02102 62.81)",
+          "oklch(49.29% 0.02102 62.81)",
+          "oklch(60.71% 0.02102 62.81)",
+          "oklch(72.14% 0.02102 62.81)",
+          "oklch(83.57% 0.02102 62.81)",
+          "oklch(95.00% 0.02102 62.81)"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder",
+        "tonalRamp": [
+          "oklch(15.00% 0.01555 60.37)",
+          "oklch(26.43% 0.01555 60.37)",
+          "oklch(37.86% 0.01555 60.37)",
+          "oklch(49.29% 0.01555 60.37)",
+          "oklch(60.71% 0.01555 60.37)",
+          "oklch(72.14% 0.01555 60.37)",
+          "oklch(83.57% 0.01555 60.37)",
+          "oklch(95.00% 0.01555 60.37)"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Link",
+        "tonalRamp": [
+          "oklch(15.00% 0.07861 47.35)",
+          "oklch(26.43% 0.07861 47.35)",
+          "oklch(37.86% 0.07861 47.35)",
+          "oklch(49.29% 0.07861 47.35)",
+          "oklch(60.71% 0.07861 47.35)",
+          "oklch(72.14% 0.07861 47.35)",
+          "oklch(83.57% 0.07861 47.35)",
+          "oklch(95.00% 0.07861 47.35)"
+        ]
+      },
+      "rust": {
+        "role": "primary",
+        "displayName": "Rust",
+        "tonalRamp": [
+          "oklch(15.00% 0.09424 46.89)",
+          "oklch(26.43% 0.09424 46.89)",
+          "oklch(37.86% 0.09424 46.89)",
+          "oklch(49.29% 0.09424 46.89)",
+          "oklch(60.71% 0.09424 46.89)",
+          "oklch(72.14% 0.09424 46.89)",
+          "oklch(83.57% 0.09424 46.89)",
+          "oklch(95.00% 0.09424 46.89)"
+        ]
+      },
+      "selection-tint": {
+        "role": "neutral",
+        "displayName": "Selection Tint",
+        "tonalRamp": [
+          "oklch(15.00% 0.05052 61.15)",
+          "oklch(26.43% 0.05052 61.15)",
+          "oklch(37.86% 0.05052 61.15)",
+          "oklch(49.29% 0.05052 61.15)",
+          "oklch(60.71% 0.05052 61.15)",
+          "oklch(72.14% 0.05052 61.15)",
+          "oklch(83.57% 0.05052 61.15)",
+          "oklch(95.00% 0.05052 61.15)"
+        ]
+      },
+      "scrollbar": {
+        "role": "neutral",
+        "displayName": "Scrollbar",
+        "tonalRamp": [
+          "oklch(15.00% 0.02984 62.16)",
+          "oklch(26.43% 0.02984 62.16)",
+          "oklch(37.86% 0.02984 62.16)",
+          "oklch(49.29% 0.02984 62.16)",
+          "oklch(60.71% 0.02984 62.16)",
+          "oklch(72.14% 0.02984 62.16)",
+          "oklch(83.57% 0.02984 62.16)",
+          "oklch(95.00% 0.02984 62.16)"
+        ]
+      },
+      "notice-fill": {
+        "role": "neutral",
+        "displayName": "Notice Fill",
+        "tonalRamp": [
+          "oklch(15.00% 0.02163 76.53)",
+          "oklch(26.43% 0.02163 76.53)",
+          "oklch(37.86% 0.02163 76.53)",
+          "oklch(49.29% 0.02163 76.53)",
+          "oklch(60.71% 0.02163 76.53)",
+          "oklch(72.14% 0.02163 76.53)",
+          "oklch(83.57% 0.02163 76.53)",
+          "oklch(95.00% 0.02163 76.53)"
+        ]
+      },
+      "notice-ink": {
+        "role": "neutral",
+        "displayName": "Notice Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.04458 62.07)",
+          "oklch(26.43% 0.04458 62.07)",
+          "oklch(37.86% 0.04458 62.07)",
+          "oklch(49.29% 0.04458 62.07)",
+          "oklch(60.71% 0.04458 62.07)",
+          "oklch(72.14% 0.04458 62.07)",
+          "oklch(83.57% 0.04458 62.07)",
+          "oklch(95.00% 0.04458 62.07)"
+        ]
+      },
+      "error-fill": {
+        "role": "neutral",
+        "displayName": "Error Fill",
+        "tonalRamp": [
+          "oklch(15.00% 0.02316 48.46)",
+          "oklch(26.43% 0.02316 48.46)",
+          "oklch(37.86% 0.02316 48.46)",
+          "oklch(49.29% 0.02316 48.46)",
+          "oklch(60.71% 0.02316 48.46)",
+          "oklch(72.14% 0.02316 48.46)",
+          "oklch(83.57% 0.02316 48.46)",
+          "oklch(95.00% 0.02316 48.46)"
+        ]
+      },
+      "error-ink": {
+        "role": "neutral",
+        "displayName": "Error Ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.08872 30.10)",
+          "oklch(26.43% 0.08872 30.10)",
+          "oklch(37.86% 0.08872 30.10)",
+          "oklch(49.29% 0.08872 30.10)",
+          "oklch(60.71% 0.08872 30.10)",
+          "oklch(72.14% 0.08872 30.10)",
+          "oklch(83.57% 0.08872 30.10)",
+          "oklch(95.00% 0.08872 30.10)"
+        ]
+      },
+      "danger": {
+        "role": "primary",
+        "displayName": "Danger",
+        "tonalRamp": [
+          "oklch(15.00% 0.11255 29.19)",
+          "oklch(26.43% 0.11255 29.19)",
+          "oklch(37.86% 0.11255 29.19)",
+          "oklch(49.29% 0.11255 29.19)",
+          "oklch(60.71% 0.11255 29.19)",
+          "oklch(72.14% 0.11255 29.19)",
+          "oklch(83.57% 0.11255 29.19)",
+          "oklch(95.00% 0.11255 29.19)"
+        ]
+      },
+      "call-turn": {
+        "role": "neutral",
+        "displayName": "Call Turn",
+        "tonalRamp": [
+          "oklch(15.00% 0.01312 71.33)",
+          "oklch(26.43% 0.01312 71.33)",
+          "oklch(37.86% 0.01312 71.33)",
+          "oklch(49.29% 0.01312 71.33)",
+          "oklch(60.71% 0.01312 71.33)",
+          "oklch(72.14% 0.01312 71.33)",
+          "oklch(83.57% 0.01312 71.33)",
+          "oklch(95.00% 0.01312 71.33)"
+        ]
+      },
+      "call-user": {
+        "role": "neutral",
+        "displayName": "Call User",
+        "tonalRamp": [
+          "oklch(15.00% 0.01951 72.56)",
+          "oklch(26.43% 0.01951 72.56)",
+          "oklch(37.86% 0.01951 72.56)",
+          "oklch(49.29% 0.01951 72.56)",
+          "oklch(60.71% 0.01951 72.56)",
+          "oklch(72.14% 0.01951 72.56)",
+          "oklch(83.57% 0.01951 72.56)",
+          "oklch(95.00% 0.01951 72.56)"
+        ]
+      },
+      "native-surface": {
+        "role": "neutral",
+        "displayName": "Native Surface",
+        "tonalRamp": [
+          "oklch(15.00% 0.00620 75.41)",
+          "oklch(26.43% 0.00620 75.41)",
+          "oklch(37.86% 0.00620 75.41)",
+          "oklch(49.29% 0.00620 75.41)",
+          "oklch(60.71% 0.00620 75.41)",
+          "oklch(72.14% 0.00620 75.41)",
+          "oklch(83.57% 0.00620 75.41)",
+          "oklch(95.00% 0.00620 75.41)"
+        ]
+      },
+      "native-line": {
+        "role": "neutral",
+        "displayName": "Native Line",
+        "tonalRamp": [
+          "oklch(15.00% 0.01685 70.51)",
+          "oklch(26.43% 0.01685 70.51)",
+          "oklch(37.86% 0.01685 70.51)",
+          "oklch(49.29% 0.01685 70.51)",
+          "oklch(60.71% 0.01685 70.51)",
+          "oklch(72.14% 0.01685 70.51)",
+          "oklch(83.57% 0.01685 70.51)",
+          "oklch(95.00% 0.01685 70.51)"
+        ]
+      },
+      "native-field": {
+        "role": "neutral",
+        "displayName": "Native Field",
+        "tonalRamp": [
+          "oklch(15.00% 0.01314 71.33)",
+          "oklch(26.43% 0.01314 71.33)",
+          "oklch(37.86% 0.01314 71.33)",
+          "oklch(49.29% 0.01314 71.33)",
+          "oklch(60.71% 0.01314 71.33)",
+          "oklch(72.14% 0.01314 71.33)",
+          "oklch(83.57% 0.01314 71.33)",
+          "oklch(95.00% 0.01314 71.33)"
+        ]
+      },
+      "native-user": {
+        "role": "neutral",
+        "displayName": "Native User",
+        "tonalRamp": [
+          "oklch(15.00% 0.01605 73.67)",
+          "oklch(26.43% 0.01605 73.67)",
+          "oklch(37.86% 0.01605 73.67)",
+          "oklch(49.29% 0.01605 73.67)",
+          "oklch(60.71% 0.01605 73.67)",
+          "oklch(72.14% 0.01605 73.67)",
+          "oklch(83.57% 0.01605 73.67)",
+          "oklch(95.00% 0.01605 73.67)"
+        ]
+      },
+      "native-reading": {
+        "role": "neutral",
+        "displayName": "Native Reading",
+        "tonalRamp": [
+          "oklch(15.00% 0.00620 75.41)",
+          "oklch(26.43% 0.00620 75.41)",
+          "oklch(37.86% 0.00620 75.41)",
+          "oklch(49.29% 0.00620 75.41)",
+          "oklch(60.71% 0.00620 75.41)",
+          "oklch(72.14% 0.00620 75.41)",
+          "oklch(83.57% 0.00620 75.41)",
+          "oklch(95.00% 0.00620 75.41)"
+        ]
+      },
+      "native-disclosure": {
+        "role": "neutral",
+        "displayName": "Native Disclosure",
+        "tonalRamp": [
+          "oklch(15.00% 0.00620 75.41)",
+          "oklch(26.43% 0.00620 75.41)",
+          "oklch(37.86% 0.00620 75.41)",
+          "oklch(49.29% 0.00620 75.41)",
+          "oklch(60.71% 0.00620 75.41)",
+          "oklch(72.14% 0.00620 75.41)",
+          "oklch(83.57% 0.00620 75.41)",
+          "oklch(95.00% 0.00620 75.41)"
+        ]
+      },
+      "chart-grid": {
+        "role": "neutral",
+        "displayName": "Chart Grid",
+        "tonalRamp": [
+          "oklch(15.00% 0.01501 70.88)",
+          "oklch(26.43% 0.01501 70.88)",
+          "oklch(37.86% 0.01501 70.88)",
+          "oklch(49.29% 0.01501 70.88)",
+          "oklch(60.71% 0.01501 70.88)",
+          "oklch(72.14% 0.01501 70.88)",
+          "oklch(83.57% 0.01501 70.88)",
+          "oklch(95.00% 0.01501 70.88)"
+        ]
+      },
+      "chart-label": {
+        "role": "neutral",
+        "displayName": "Chart Label",
+        "tonalRamp": [
+          "oklch(15.00% 0.01402 59.33)",
+          "oklch(26.43% 0.01402 59.33)",
+          "oklch(37.86% 0.01402 59.33)",
+          "oklch(49.29% 0.01402 59.33)",
+          "oklch(60.71% 0.01402 59.33)",
+          "oklch(72.14% 0.01402 59.33)",
+          "oklch(83.57% 0.01402 59.33)",
+          "oklch(95.00% 0.01402 59.33)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Unified workspace Lora page headings."
+      },
+      "display-mobile": {
+        "displayName": "Display Mobile",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      },
+      "native-display": {
+        "displayName": "Native Display",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      },
+      "native-display-mobile": {
+        "displayName": "Native Display Mobile",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      },
+      "conversation": {
+        "displayName": "Conversation",
+        "purpose": "Plain assistant answers and unified user messages."
+      },
+      "native-body": {
+        "displayName": "Native Body",
+        "purpose": "Retained Streamlit reading and controls."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      },
+      "navigation": {
+        "displayName": "Navigation",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      },
+      "supporting": {
+        "displayName": "Supporting",
+        "purpose": "Observed active role; see DESIGN.md Typography."
+      }
+    },
+    "shadows": [
+      {
+        "name": "composer-focus",
+        "value": "0 0 0 1px #9e8c7a",
+        "purpose": "Visible focus-within feedback for the unified composer."
+      },
+      {
+        "name": "call-dialog",
+        "value": "0 20px 70px #352d2824",
+        "purpose": "Native call dialog only; paired with #352d2859 backdrop."
+      }
+    ],
+    "motion": [
+      {
+        "name": "unified-control",
+        "value": "background-color 160ms ease-out",
+        "purpose": "Unified button feedback; disabled for reduced motion."
+      },
+      {
+        "name": "native-control",
+        "value": "180ms ease-out",
+        "purpose": "Retained Streamlit background/border/text feedback."
+      },
+      {
+        "name": "voice-activity",
+        "value": "transform 100ms ease-out",
+        "purpose": "Functional microphone-level feedback; reduced motion removes transition."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition:none!important;animation:none!important;scroll-behavior:auto!important",
+        "purpose": "Keep state text without animated feedback."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "unified-drawer-max",
+        "value": "720px"
+      },
+      {
+        "name": "streamlit-mobile-max",
+        "value": "700px"
+      },
+      {
+        "name": "native-column-reflow",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "description": "A compact mentor action with warm brown fill.",
+      "html": "<button class=\"ds-primary\">Start a voice call</button>",
+      "css": ".ds-primary{font:15px/1.65 \"Segoe UI\",Arial,sans-serif;min-height:44px;border:1px solid var(--line,#e3ddd6);border-radius:10px;padding:.6rem .9rem;cursor:pointer;transition:background-color .16s ease-out;background:var(--accent,#66564a);color:#fffdf9;border-color:var(--accent,#66564a)}.ds-primary:hover{background:#493d34}.ds-primary:focus-visible{outline:2px solid #865339;outline-offset:3px}.ds-primary:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){button{transition:none}}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "description": "Transparent native action used inside optional tools.",
+      "html": "<button class=\"ds-secondary\">Save check-in</button>",
+      "css": ".ds-secondary{font:15px/1.65 \"Segoe UI\",Arial,sans-serif;min-height:44px;border:1px solid var(--line,#e3ddd6);border-radius:10px;padding:.6rem .9rem;cursor:pointer;transition:background-color .16s ease-out;background:transparent;color:var(--ink,#352d28)}.ds-secondary:hover{background:#e8e2da}.ds-secondary:focus-visible{outline:2px solid #865339;outline-offset:3px}.ds-secondary:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){button{transition:none}}",
+      "refersTo": "button-secondary"
+    },
+    {
+      "name": "Send control",
+      "kind": "button",
+      "description": "Labelled circular send action in the composer.",
+      "html": "<button class=\"ds-send\" aria-label=\"Send message\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m7 11 5-5 5 5M12 6v13\"/></svg></button>",
+      "css": ".ds-send{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:11px;border:0;border-radius:50%;background:var(--accent,#66564a);color:#fffdf9;cursor:pointer;transition:background-color .16s ease-out}.ds-send svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.ds-send:hover{background:#493d34}.ds-send:focus-visible{outline:2px solid #865339;outline-offset:3px}.ds-send:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){button{transition:none}}",
+      "refersTo": "send-icon"
+    },
+    {
+      "name": "Sidebar navigation",
+      "kind": "nav",
+      "description": "Selected Chat and bottom three-dot Settings use native buttons with visible labels.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Workspace\"><button class=\"ds-nav-row\" aria-current=\"page\">Chat</button><button class=\"ds-nav-row\">AI Mentor</button><button class=\"ds-nav-row\">Vitals</button><button class=\"ds-nav-row ds-nav-bottom\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"5\" cy=\"12\" r=\"1\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/></svg>Settings</button></nav>",
+      "css": ".ds-nav{background:var(--sidebar,#f1eee9);padding:12px;width:216px;font:14px/1.65 \"Segoe UI\",Arial,sans-serif}.ds-nav-row{display:flex;align-items:center;gap:12px;border:0;border-radius:9px;min-height:44px;width:100%;padding:9px 13px;text-align:left;font:inherit;background:transparent;color:var(--ink,#352d28);cursor:pointer;transition:background-color .16s ease-out}.ds-nav-row[aria-current=page]{background:#e4ded6}.ds-nav-row:hover{background:#e8e2da}.ds-nav-row[aria-current=page]:hover{background:#e4ded6}.ds-nav-row:focus-visible{outline:2px solid #865339;outline-offset:3px}.ds-nav-bottom{margin-top:72px}.ds-nav-row svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7}@media(prefers-reduced-motion:reduce){button{transition:none}}",
+      "refersTo": "sidebar-navigation"
+    },
+    {
+      "name": "Message composer",
+      "kind": "input",
+      "description": "One labelled textarea with a restrained focus-within boundary.",
+      "html": "<form class=\"ds-composer\"><label class=\"ds-sr\" for=\"ds-text\">Message MindSync</label><textarea id=\"ds-text\" class=\"ds-text\" rows=\"1\" placeholder=\"Message MindSync\"></textarea></form>",
+      "css": ".ds-composer{display:flex;align-items:flex-end;gap:6px;border:1px solid #d9d0c5;background:var(--surface,#fffdfa);border-radius:24px;padding:9px 10px 9px 18px}.ds-composer:focus-within{border-color:#9e8c7a;box-shadow:0 0 0 1px #9e8c7a}.ds-text{font:15px/24px \"Segoe UI\",Arial,sans-serif;color:var(--ink,#352d28);border:0;background:transparent;min-height:44px;max-height:180px;width:100%;resize:none;padding:10px 0;outline:0;caret-color:var(--accent,#66564a)}.ds-text::placeholder{color:#786f68;opacity:1}.ds-text:focus-visible{outline:0}.ds-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:720px){.ds-text{font-size:16px}}",
+      "refersTo": "composer"
+    },
+    {
+      "name": "Settings field",
+      "kind": "input",
+      "description": "Visible native label and warm field treatment.",
+      "html": "<label class=\"ds-field-label\">Check-in times<input class=\"ds-field\" placeholder=\"10:00, 17:00\"></label>",
+      "css": ".ds-field-label{display:block;font:13px/1.65 \"Segoe UI\",Arial,sans-serif;color:var(--ink,#352d28)}.ds-field{display:block;width:100%;margin-top:6px;color:var(--ink,#352d28);font:15px/1.65 \"Segoe UI\",Arial,sans-serif;border:1px solid #d5c8bd;border-radius:9px;background:var(--surface,#fffdfa);padding:9px 11px;min-height:42px;max-width:100%}.ds-field:focus-visible{outline:2px solid #865339;outline-offset:3px}",
+      "refersTo": "field"
+    },
+    {
+      "name": "User turn",
+      "kind": "custom",
+      "description": "A soft right-aligned bubble; assistant answers remain plain.",
+      "html": "<article class=\"ds-user\"><p>I would like to think this through.</p></article>",
+      "css": ".ds-user{max-width:90%;width:fit-content;margin-left:auto;background:#eee8e0;padding:11px 17px;border-radius:20px;color:var(--ink,#352d28);font:15px/1.8 \"Segoe UI\",Arial,sans-serif}.ds-user p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}",
+      "refersTo": "user-turn"
+    },
+    {
+      "name": "Evidence disclosure",
+      "kind": "custom",
+      "description": "Native detail attached to an answer.",
+      "html": "<details class=\"ds-details\"><summary>What information was checked</summary><p>Current readings · completed</p></details>",
+      "css": ".ds-details{font:12px/1.65 \"Segoe UI\",Arial,sans-serif;color:var(--ink,#352d28);border-top:1px solid var(--line,#e3ddd6);margin:20px 0;padding-top:4px}.ds-details summary{cursor:pointer;min-height:44px;padding:9px 0;font-size:13px}.ds-details summary:hover{color:#493d34}.ds-details summary:focus-visible{outline:2px solid #865339;outline-offset:3px}.ds-details p{font-size:12px;margin:0 0 .8rem}"
+    },
+    {
+      "name": "Call dialog",
+      "kind": "custom",
+      "description": "Visual sample; runtime owns focus, Escape and call actions.",
+      "html": "<section class=\"ds-dialog\" aria-labelledby=\"ds-call-title\"><h2 id=\"ds-call-title\">A moment to check in?</h2><p>Answering is optional. Your microphone stays off until you choose voice and grant permission.</p><div class=\"ds-call-actions\"><button class=\"ds-call-primary\">Answer with voice</button><button>Answer with text</button><button>Snooze 15 min</button><button>Decline</button></div></section>",
+      "css": ".ds-dialog{background:var(--surface,#fffdfa);color:var(--ink,#352d28);border:1px solid #d8cabc;border-radius:18px;padding:32px;max-width:556px;text-align:center;box-shadow:0 20px 70px #352d2824;font:15px/1.65 \"Segoe UI\",Arial,sans-serif}.ds-dialog h2{font:400 28px \"MindSync Lora\",Georgia,serif;margin:0 0 16px}.ds-dialog p{font-size:12px;color:var(--muted,#6f655e)}.ds-call-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}.ds-call-actions button{font:15px/1.65 \"Segoe UI\",Arial,sans-serif;min-height:44px;border:1px solid var(--line,#e3ddd6);border-radius:10px;padding:.6rem .9rem;cursor:pointer;transition:background-color .16s ease-out;color:var(--ink,#352d28);background:transparent}.ds-call-actions button:hover{background:#e8e2da}.ds-call-actions .ds-call-primary{background:var(--accent,#66564a);color:#fffdf9;border-color:var(--accent,#66564a)}.ds-call-actions .ds-call-primary:hover{background:#493d34}.ds-call-actions button:focus-visible{outline:2px solid #865339;outline-offset:3px}@media(max-width:720px){.ds-dialog{padding:24px}}@media(prefers-reduced-motion:reduce){button{transition:none}}",
+      "refersTo": "call-dialog"
+    },
+    {
+      "name": "Native comparison surface",
+      "kind": "card",
+      "description": "Retained explicit two-response comparison in Streamlit.",
+      "html": "<section class=\"ds-compare\"><h3>Same question. Two perspectives.</h3><p>Without health context</p><p>With relevant health context</p></section>",
+      "css": ".ds-compare{font-family:\"Source Sans\",sans-serif;padding:1.5rem;border-radius:18px;background:rgba(252,249,245,.97);color:var(--ink,#352d28)}.ds-compare h3{font-size:1.18rem;font-weight:600;margin:0 0 1rem}.ds-compare p{line-height:1.65}@media(max-width:700px){.ds-compare{padding:1rem}}",
+      "refersTo": "native-comparison"
+    }
+  ],
+  "narrative": {
+    "northStar": "Warm minimal workbench",
+    "overview": "MindSync puts the conversation first. Warm off-white, brown ink, a quiet left sidebar and a restrained Lora greeting give the workspace its own identity. The enso remains in the wordmark; the main canvas is plain and open. Familiar navigation and a compact composer make optional wellbeing tools available without surrounding the conversation with panels.\n\nThe user's later 24 November 2026 request supersedes the decorative landscape and Today / Memory / Preferences topology. This is a layout distillation of the incumbent identity, not OpenAI branding. The built sources are `frontend/app.py`, `frontend/style.css` and `src/mindsync/mentor/web/`. The Streamlit conversation retains its explicit comparison and simulator; the unified mentor workspace adds conversation history, voice and Settings. `PRODUCT.md` owns behavior and permission truth. The surface briefs record each implementation's composition.",
+    "keyCharacteristics": [
+      "Warm plain canvas, a slightly darker sidebar and brown actions.",
+      "Lora greetings with sans-serif conversation and native controls.",
+      "Left navigation, an open reading column and a compact composer.",
+      "Plain assistant answers, soft user bubbles and inspectable evidence.",
+      "Optional monitoring and personalization behind explicit Settings controls."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Stays Readable Rule",
+        "body": "Keep evidence metadata, units and qualifications fully opaque; use the muted text role rather than fading the element.",
+        "section": "colors"
+      },
+      {
+        "name": "The Chat Comes First Rule",
+        "body": "Keep the main entry view focused on the conversation and composer; place monitoring, vitals, saved-detail review and preferences behind the left navigation or its disclosures.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Reading Rule",
+        "body": "Keep unified assistant answers on the plain canvas; reserve filled surfaces for input, user turns, functional feedback and dialogs.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the plain warm canvas, darker sidebar and brown action roles recorded in the frontmatter.",
+      "Do keep conversation and composer central, with secondary functions in left navigation or disclosures.",
+      "Do preserve visible navigation labels, programmatic input names, keyboard focus and native disabled states.",
+      "Do keep sources, units, qualifications and missing-data explanations opaque and readable.",
+      "Do keep personalization, full transcript retention, monitoring, health context and calling as separate explicit choices.",
+      "Do retain saved-detail review/deletion inside Settings and labelled text fallback in calls.",
+      "Do preserve simulated-data provenance, comparison labels and visible live-provider failures.",
+      "Do retain licensed font and archived artwork provenance files."
+    ],
+    "donts": [
+      "Don't restore the decorative landscape, front-facing Memory page or welcome panel grid to the primary surfaces.",
+      "Don't copy OpenAI branding; use MindSync's warm palette, Lora and enso identity.",
+      "Don't surround ordinary unified assistant answers with decorative cards or add ornamental motion.",
+      "Don't let navigation, inspecting vitals or a check-in silently grant permissions or start the microphone.",
+      "Don't imply every conversation is permanently saved when transcript retention is off.",
+      "Don't turn missing stress observations into a zero/calm score or present a prototype threshold as clinical evidence.",
+      "Don't treat generated sidecar ramps as approved application colors or screenshots as accessibility/clinical certification."
+    ]
+  }
+}

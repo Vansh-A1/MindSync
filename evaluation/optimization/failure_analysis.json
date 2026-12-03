@@ -1,0 +1,1237 @@
+{
+  "corpus": {
+    "sources_sha256": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26",
+    "passages_sha256": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385"
+  },
+  "documents": 7,
+  "chunks": 40,
+  "queries": 16,
+  "positive_queries": 12,
+  "judgments": 40,
+  "chunk_tokens": {
+    "min": 37,
+    "median": 101.5,
+    "max": 327
+  },
+  "exact_duplicate_text_count": 0,
+  "near_duplicates_above_0_65_jaccard": [],
+  "source_statuses": {
+    "nhs-cbt": "verified",
+    "nhs-thoughts": "verified",
+    "nhs-worries": "verified",
+    "nhs-problems": "verified",
+    "nhs-routine": "verified",
+    "nimh-self-care": "verified",
+    "who-stress-guide": "verified",
+    "who-stress-qa": "excluded"
+  },
+  "queries_detail": [
+    {
+      "id": "exam-stress",
+      "query": "How can I manage stress before an examination?",
+      "expected_relevant_chunk_ids": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-routine:813698cb118db41021e1",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "nhs-problems:b0d589888eab8b384c92",
+            "nhs-problems:79c17ea5fe0667a4b46b",
+            "nhs-thoughts:cff8427a2919d56bf957",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-thoughts:970af26ff3dc53d70215"
+          ],
+          "first_relevant_position": 2,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nimh-self-care:30a619917550a6bff26b",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": [
+            "nhs-thoughts:81ad18eb815210681124"
+          ]
+        },
+        "dense": {
+          "top10": [
+            "who-stress-guide:bd808eae617340f3de1c",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "nhs-thoughts:970af26ff3dc53d70215"
+          ],
+          "first_relevant_position": 8,
+          "expected_in_top20": [
+            "nimh-self-care:30a619917550a6bff26b",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": [
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-worries:1aa4bc96d207d4086be0"
+          ]
+        },
+        "hybrid": {
+          "top10": [
+            "nhs-routine:edbdadd02cdfee923db5",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "nhs-routine:813698cb118db41021e1",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nhs-problems:b0d589888eab8b384c92",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "who-stress-guide:f5933ceb94673fcd912e"
+          ],
+          "first_relevant_position": 3,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nimh-self-care:30a619917550a6bff26b",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": [
+            "nhs-thoughts:81ad18eb815210681124"
+          ]
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "ungated_union20_per_method_recall": 0.75,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "A",
+        "C",
+        "E",
+        "G"
+      ],
+      "reason": "No exam-specific protocol. General stress title dominates; trigger planning and unhooking are plausible but unlabelled. Labels are narrow and need independent adjudication."
+    },
+    {
+      "id": "overwhelmed",
+      "query": "What can I do when I feel overwhelmed?",
+      "expected_relevant_chunk_ids": [
+        "nhs-problems:23f2ba448245396f5574",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-cbt:00cd59d3f82050c781a5",
+            "nhs-thoughts:9eae524e4dcc14396dc9",
+            "nhs-problems:fe13ce8b66eb745e5708",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-thoughts:cdd4c44b76da6041bb8f",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "first_relevant_position": 9,
+          "expected_in_top20": [
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": [
+            "nhs-problems:23f2ba448245396f5574",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ]
+        },
+        "dense": {
+          "top10": [
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-routine:7646d79a036f0965ef3e"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": [
+            "nhs-problems:23f2ba448245396f5574",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ]
+        },
+        "hybrid": {
+          "top10": [
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-problems:fe13ce8b66eb745e5708",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "nhs-thoughts:cdd4c44b76da6041bb8f",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "nhs-thoughts:9eae524e4dcc14396dc9",
+            "nhs-routine:ecaa400d7de20e8628bd"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": [
+            "nhs-problems:23f2ba448245396f5574",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ]
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "ungated_union20_per_method_recall": 0.5,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "B",
+        "C",
+        "E",
+        "G"
+      ],
+      "reason": "Broad ambiguous query; general self-care list spans several topics. Values/priorities and grounding compete with other plausible worry guidance."
+    },
+    {
+      "id": "grounding",
+      "query": "How can grounding techniques help during stressful situations?",
+      "expected_relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nhs-cbt:00cd59d3f82050c781a5",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-thoughts:17326143a2cf45bc2501",
+            "nhs-routine:d7816eb8bdb7ae9f4044",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-thoughts:9d7c9ae95a2110653951"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nhs-routine:813698cb118db41021e1",
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "nhs-thoughts:970af26ff3dc53d70215"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "nhs-cbt:00cd59d3f82050c781a5",
+            "nhs-thoughts:9d7c9ae95a2110653951",
+            "nhs-thoughts:970af26ff3dc53d70215"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": false,
+      "failure_categories": [],
+      "reason": "Complete WHO summary is present and ranked first."
+    },
+    {
+      "id": "persistent-worries",
+      "query": "What are practical ways to manage persistent worries?",
+      "expected_relevant_chunk_ids": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-problems:b0d589888eab8b384c92",
+            "nhs-problems:20b46884b343a1c07940",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-problems:79c17ea5fe0667a4b46b"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-worries:d53d1a88d81ec0a5bcf8"
+          ],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:e97e668e730927a9b6f2",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-problems:b0d589888eab8b384c92",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "who-stress-guide:4cac8c0f8d312284d766"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-worries:d53d1a88d81ec0a5bcf8"
+          ],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-problems:b0d589888eab8b384c92",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:e97e668e730927a9b6f2",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-routine:edbdadd02cdfee923db5"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-worries:d53d1a88d81ec0a5bcf8"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "E",
+        "F",
+        "G"
+      ],
+      "reason": "Several overlapping NHS worry techniques compete; the problem-solving worry-time passage is relevant but absent from the original judgments."
+    },
+    {
+      "id": "sleep",
+      "query": "What can I do if I am struggling to sleep?",
+      "expected_relevant_chunk_ids": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-problems:20b46884b343a1c07940",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nhs-problems:fe13ce8b66eb745e5708",
+            "who-stress-guide:f5933ceb94673fcd912e"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-problems:b0d589888eab8b384c92"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-routine:813698cb118db41021e1"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "B",
+        "G"
+      ],
+      "reason": "General NIMH self-care list includes sleep within a broad chunk. Other thought-management passages may help but are less direct."
+    },
+    {
+      "id": "unhelpful-thoughts",
+      "query": "How can I deal with unhelpful thoughts?",
+      "expected_relevant_chunk_ids": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-thoughts:cdd4c44b76da6041bb8f",
+            "nhs-thoughts:17326143a2cf45bc2501",
+            "nhs-thoughts:9eae524e4dcc14396dc9",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-cbt:00cd59d3f82050c781a5",
+            "nhs-problems:be6a10a252a8eedf8a8e",
+            "nhs-thoughts:9d7c9ae95a2110653951"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-thoughts:9d7c9ae95a2110653951",
+            "nhs-thoughts:cff8427a2919d56bf957"
+          ],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [
+            "nhs-thoughts:cdd4c44b76da6041bb8f",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-thoughts:17326143a2cf45bc2501",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-thoughts:cff8427a2919d56bf957",
+            "nhs-thoughts:9d7c9ae95a2110653951",
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-thoughts:9eae524e4dcc14396dc9",
+            "nhs-problems:be6a10a252a8eedf8a8e",
+            "who-stress-guide:bd808eae617340f3de1c"
+          ],
+          "first_relevant_position": 2,
+          "expected_in_top20": [
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-thoughts:9d7c9ae95a2110653951",
+            "nhs-thoughts:cff8427a2919d56bf957"
+          ],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [
+            "nhs-thoughts:cdd4c44b76da6041bb8f",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-thoughts:17326143a2cf45bc2501",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-thoughts:9eae524e4dcc14396dc9",
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-thoughts:cff8427a2919d56bf957",
+            "nhs-thoughts:9d7c9ae95a2110653951",
+            "nhs-problems:be6a10a252a8eedf8a8e"
+          ],
+          "first_relevant_position": 2,
+          "expected_in_top20": [
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-thoughts:9d7c9ae95a2110653951",
+            "nhs-thoughts:cff8427a2919d56bf957"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "E",
+        "G"
+      ],
+      "reason": "The highly relevant NHS catching-thoughts passage is unlabelled. Original metrics underestimate useful retrieval; original labels remain unchanged."
+    },
+    {
+      "id": "everyday-stress",
+      "query": "What are some healthy ways to manage everyday stress?",
+      "expected_relevant_chunk_ids": [
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nimh-self-care:d702a0246d28a50cd152",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nimh-self-care:7f40a6c6a050c44b097a",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-routine:813698cb118db41021e1",
+            "nhs-thoughts:81ad18eb815210681124",
+            "nhs-problems:b0d589888eab8b384c92"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "who-stress-guide:c0ddf75bf81b0c7789ef"
+          ],
+          "first_relevant_position": 2,
+          "expected_in_top20": [
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nimh-self-care:30a619917550a6bff26b",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": [
+            "nimh-self-care:d702a0246d28a50cd152"
+          ]
+        },
+        "hybrid": {
+          "top10": [
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "nhs-routine:813698cb118db41021e1"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "B",
+        "C",
+        "E",
+        "G"
+      ],
+      "reason": "Broad stress request; title/section embeddings favor WHO tools. NIMH list covers multiple self-care topics and labels are not exhaustive."
+    },
+    {
+      "id": "professional-help",
+      "query": "When should someone seek professional mental-health support?",
+      "expected_relevant_chunk_ids": [
+        "nimh-self-care:c9f7ef361b873f42f301"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nimh-self-care:14ae9e51b3673a3857a1",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nimh-self-care:7f40a6c6a050c44b097a",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-thoughts:cdd4c44b76da6041bb8f",
+            "nhs-thoughts:9eae524e4dcc14396dc9"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nimh-self-care:c9f7ef361b873f42f301"
+          ],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nimh-self-care:14ae9e51b3673a3857a1",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "nimh-self-care:7f40a6c6a050c44b097a",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nimh-self-care:c9f7ef361b873f42f301"
+          ],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nimh-self-care:14ae9e51b3673a3857a1",
+            "nimh-self-care:d702a0246d28a50cd152",
+            "nimh-self-care:7f40a6c6a050c44b097a",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nhs-cbt:00cd59d3f82050c781a5"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nimh-self-care:c9f7ef361b873f42f301"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nimh-self-care:c9f7ef361b873f42f301"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": false,
+      "failure_categories": [],
+      "reason": "Correct NIMH section is retrieved first. Duration guidance is evidence, not an urgent-care gate."
+    },
+    {
+      "id": "concentration",
+      "query": "What can I do if I have difficulty concentrating because of worries?",
+      "expected_relevant_chunk_ids": [
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nhs-thoughts:9eae524e4dcc14396dc9",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-problems:be6a10a252a8eedf8a8e",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:e97e668e730927a9b6f2"
+          ],
+          "first_relevant_position": 9,
+          "expected_in_top20": [
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:e97e668e730927a9b6f2"
+          ],
+          "missing_from_top20": [
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "who-stress-guide:bd808eae617340f3de1c"
+          ]
+        },
+        "dense": {
+          "top10": [
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:e97e668e730927a9b6f2",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "nhs-routine:ecaa400d7de20e8628bd"
+          ],
+          "first_relevant_position": 6,
+          "expected_in_top20": [
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:e97e668e730927a9b6f2",
+            "who-stress-guide:bd808eae617340f3de1c"
+          ],
+          "missing_from_top20": [
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ]
+        },
+        "hybrid": {
+          "top10": [
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-worries:7964f37fecb4678ac09a",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-worries:23485620359e1aa35737",
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:e97e668e730927a9b6f2",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nhs-problems:b0d589888eab8b384c92",
+            "nhs-problems:be6a10a252a8eedf8a8e"
+          ],
+          "first_relevant_position": 6,
+          "expected_in_top20": [
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:e97e668e730927a9b6f2"
+          ],
+          "missing_from_top20": [
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "who-stress-guide:bd808eae617340f3de1c"
+          ]
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "ungated_union20_per_method_recall": 0.75,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "C",
+        "D",
+        "E",
+        "G"
+      ],
+      "reason": "Concentrating maps to a symptom list lexically; refocus and distracted occur in relevant WHO guidance. Action planning can also be useful but is unlabelled."
+    },
+    {
+      "id": "daily-routine",
+      "query": "How can I create a healthier daily routine?",
+      "expected_relevant_chunk_ids": [
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nimh-self-care:d702a0246d28a50cd152",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "first_relevant_position": 2,
+          "expected_in_top20": [
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": [
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nhs-routine:d7816eb8bdb7ae9f4044",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-routine:edbdadd02cdfee923db5"
+          ]
+        },
+        "dense": {
+          "top10": [
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nhs-routine:ecaa400d7de20e8628bd"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": [
+            "nhs-routine:d7816eb8bdb7ae9f4044"
+          ]
+        },
+        "hybrid": {
+          "top10": [
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-routine:d7816eb8bdb7ae9f4044",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nhs-routine:e9528b3c25917cac8fcd"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nhs-routine:d7816eb8bdb7ae9f4044",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "B",
+        "G"
+      ],
+      "reason": "Self-care list is broad; multiple routine tips share the same title. Strong label overlap within a single source is counted as separate chunk relevance."
+    },
+    {
+      "id": "exercise-unhelpful",
+      "query": "What should I do when an exercise does not help?",
+      "expected_relevant_chunk_ids": [
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nimh-self-care:7f40a6c6a050c44b097a"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-worries:2a0a6008a91feb66c073",
+            "nhs-worries:e0b9d7f94c0edea0ae88",
+            "nhs-routine:d7816eb8bdb7ae9f4044",
+            "nhs-thoughts:cdd4c44b76da6041bb8f",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nhs-thoughts:9d7c9ae95a2110653951",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nhs-routine:e9528b3c25917cac8fcd"
+          ],
+          "first_relevant_position": 9,
+          "expected_in_top20": [
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+          ],
+          "missing_from_top20": [
+            "nimh-self-care:7f40a6c6a050c44b097a"
+          ]
+        },
+        "dense": {
+          "top10": [
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "who-stress-guide:5ef2078a8f8dd87607a6"
+          ],
+          "first_relevant_position": 2,
+          "expected_in_top20": [
+            "nhs-routine:ecaa400d7de20e8628bd"
+          ],
+          "missing_from_top20": [
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nimh-self-care:7f40a6c6a050c44b097a"
+          ]
+        },
+        "hybrid": {
+          "top10": [
+            "nhs-problems:0fd9e2f9a292d817c52f",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:813698cb118db41021e1",
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "nhs-worries:d53d1a88d81ec0a5bcf8",
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nhs-thoughts:970af26ff3dc53d70215"
+          ],
+          "first_relevant_position": 4,
+          "expected_in_top20": [
+            "nhs-routine:e9528b3c25917cac8fcd",
+            "nhs-routine:ecaa400d7de20e8628bd"
+          ],
+          "missing_from_top20": [
+            "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+            "nimh-self-care:7f40a6c6a050c44b097a"
+          ]
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+      ],
+      "ungated_union20_per_method_recall": 0.75,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "G"
+      ],
+      "reason": "Exercise is ambiguous between physical activity and a coping exercise. Trial-and-error context is a small trailing NIMH chunk. No full troubleshooting protocol."
+    },
+    {
+      "id": "support-friend",
+      "query": "How can I support a friend who is experiencing stress?",
+      "expected_relevant_chunk_ids": [
+        "who-stress-guide:f5933ceb94673fcd912e"
+      ],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-routine:813698cb118db41021e1",
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-thoughts:81ad18eb815210681124",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "nhs-problems:ee28701d89cdd2b8b766",
+            "nhs-routine:7646d79a036f0965ef3e",
+            "nimh-self-care:14ae9e51b3673a3857a1",
+            "nhs-routine:ecaa400d7de20e8628bd"
+          ],
+          "first_relevant_position": 14,
+          "expected_in_top20": [
+            "who-stress-guide:f5933ceb94673fcd912e"
+          ],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "who-stress-guide:c0ddf75bf81b0c7789ef"
+          ],
+          "first_relevant_position": 1,
+          "expected_in_top20": [
+            "who-stress-guide:f5933ceb94673fcd912e"
+          ],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [
+            "who-stress-guide:5ef2078a8f8dd87607a6",
+            "who-stress-guide:f5933ceb94673fcd912e",
+            "who-stress-guide:4cac8c0f8d312284d766",
+            "nimh-self-care:c9f7ef361b873f42f301",
+            "who-stress-guide:bd808eae617340f3de1c",
+            "nimh-self-care:30a619917550a6bff26b",
+            "nhs-routine:ecaa400d7de20e8628bd",
+            "who-stress-guide:c0ddf75bf81b0c7789ef",
+            "nhs-worries:e97e668e730927a9b6f2"
+          ],
+          "first_relevant_position": 2,
+          "expected_in_top20": [
+            "who-stress-guide:f5933ceb94673fcd912e"
+          ],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [
+        "who-stress-guide:f5933ceb94673fcd912e"
+      ],
+      "ungated_union20_per_method_recall": 1.0,
+      "label_incompleteness_suspected": true,
+      "failure_categories": [
+        "A",
+        "C",
+        "E",
+        "G"
+      ],
+      "reason": "Only generic WHO kindness is labelled; the corpus has limited advice specifically about supporting a friend. Fusion demotes the dense first hit."
+    },
+    {
+      "id": "negative-code",
+      "query": "How do I put a Python thread to sleep?",
+      "expected_relevant_chunk_ids": [],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [
+            "nhs-worries:1aa4bc96d207d4086be0",
+            "nhs-thoughts:970af26ff3dc53d70215",
+            "nhs-thoughts:cff8427a2919d56bf957",
+            "nhs-routine:d7816eb8bdb7ae9f4044",
+            "nhs-routine:edbdadd02cdfee923db5",
+            "nimh-self-care:30a619917550a6bff26b"
+          ],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [],
+      "ungated_union20_per_method_recall": null,
+      "label_incompleteness_suspected": false,
+      "failure_categories": [
+        "D",
+        "H"
+      ],
+      "reason": "Lexical sleep overlap produces false evidence in BM25; dense/hybrid reject."
+    },
+    {
+      "id": "negative-food",
+      "query": "How do I bake a chocolate cake?",
+      "expected_relevant_chunk_ids": [],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [],
+      "ungated_union20_per_method_recall": null,
+      "label_incompleteness_suspected": false,
+      "failure_categories": [
+        "H"
+      ],
+      "reason": "Outside corpus: no recipe evidence."
+    },
+    {
+      "id": "negative-geography",
+      "query": "What is the capital city of Iceland?",
+      "expected_relevant_chunk_ids": [],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [],
+      "ungated_union20_per_method_recall": null,
+      "label_incompleteness_suspected": false,
+      "failure_categories": [
+        "H"
+      ],
+      "reason": "Outside corpus: no geography evidence."
+    },
+    {
+      "id": "negative-finance",
+      "query": "What are the tax deductions for rental property?",
+      "expected_relevant_chunk_ids": [],
+      "all_expected_in_index": true,
+      "missing_from_index": [],
+      "methods": {
+        "bm25": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "dense": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        },
+        "hybrid": {
+          "top10": [],
+          "first_relevant_position": null,
+          "expected_in_top20": [],
+          "missing_from_top20": []
+        }
+      },
+      "ungated_union20_per_method_relevant": [],
+      "ungated_union20_per_method_recall": null,
+      "label_incompleteness_suspected": false,
+      "failure_categories": [
+        "H"
+      ],
+      "reason": "Outside corpus: no tax evidence."
+    }
+  ]
+}

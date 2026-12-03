@@ -1,0 +1,614 @@
+{
+  "dev": [
+    {
+      "id": "worry-plan",
+      "query": "Once I identify a worry I can change, how do I turn it into a practical plan?",
+      "expected": [
+        "nhs-problems:ee28701d89cdd2b8b766",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "top10": [
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-problems:20b46884b343a1c07940",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "missing_from_pool": [
+        "nhs-problems:ee28701d89cdd2b8b766"
+      ],
+      "filtered_expected": [
+        "nhs-problems:fe13ce8b66eb745e5708"
+      ],
+      "expected_below_top5": [],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E relevance filtering",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "uncontrollable",
+      "query": "I cannot control the thing I worry about. What can I practise?",
+      "expected": [
+        "nhs-worries:23485620359e1aa35737",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "who-stress-guide:c0ddf75bf81b0c7789ef"
+      ],
+      "top10": [
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-problems:20b46884b343a1c07940",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-problems:b0d589888eab8b384c92"
+      ],
+      "missing_from_pool": [
+        "who-stress-guide:c0ddf75bf81b0c7789ef"
+      ],
+      "filtered_expected": [
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "expected_below_top5": [],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E relevance filtering",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "not-working",
+      "query": "A wellbeing technique helps other people but not me. How should I choose what to try?",
+      "expected": [
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nimh-self-care:7f40a6c6a050c44b097a"
+      ],
+      "top10": [
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "who-stress-guide:4cac8c0f8d312284d766"
+      ],
+      "missing_from_pool": [
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nimh-self-care:7f40a6c6a050c44b097a"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "reframe-limit",
+      "query": "What if I cannot change an upsetting thought into a positive one?",
+      "expected": [
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "who-stress-guide:c0ddf75bf81b0c7789ef"
+      ],
+      "top10": [
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:cdd4c44b76da6041bb8f",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:17326143a2cf45bc2501",
+        "nhs-thoughts:81ad18eb815210681124",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-thoughts:9eae524e4dcc14396dc9",
+        "nhs-worries:23485620359e1aa35737"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "who-stress-guide:c0ddf75bf81b0c7789ef"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": "return-present",
+      "query": "Please help me understand how to stop getting carried away by thoughts and come back to what I am doing.",
+      "expected": [
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "top10": [
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:81ad18eb815210681124"
+      ],
+      "missing_from_pool": [
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "options",
+      "query": "How can I compare possible solutions to a problem and then decide when to act?",
+      "expected": [
+        "nhs-problems:ee28701d89cdd2b8b766",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "top10": [
+        "nhs-problems:20b46884b343a1c07940",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-problems:ee28701d89cdd2b8b766",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-problems:23f2ba448245396f5574",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nhs-problems:79c17ea5fe0667a4b46b",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "first_relevant_position": 2,
+      "possible_causes": [
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "catastrophe",
+      "query": "I keep jumping to the worst conclusion. How can I look at the situation differently?",
+      "expected": [
+        "nhs-thoughts:17326143a2cf45bc2501",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "top10": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:17326143a2cf45bc2501",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [
+        "nhs-thoughts:970af26ff3dc53d70215"
+      ],
+      "expected_below_top5": [],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "E relevance filtering",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "deadline-trigger",
+      "query": "Busy deadlines tend to affect my mood. How can I prepare around those triggers?",
+      "expected": [
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-routine:edbdadd02cdfee923db5"
+      ],
+      "top10": [
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [
+        "nhs-routine:7646d79a036f0965ef3e"
+      ],
+      "expected_below_top5": [],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "E relevance filtering",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "self-care-trial",
+      "query": "How do I find a self-care activity that fits me if the first one does not help?",
+      "expected": [
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nimh-self-care:7f40a6c6a050c44b097a"
+      ],
+      "top10": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "nimh-self-care:7f40a6c6a050c44b097a",
+        "nimh-self-care:14ae9e51b3673a3857a1",
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "nhs-cbt:00cd59d3f82050c781a5",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "missing_from_pool": [
+        "nhs-problems:0fd9e2f9a292d817c52f"
+      ],
+      "filtered_expected": [
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "expected_below_top5": [
+        "nhs-routine:ecaa400d7de20e8628bd"
+      ],
+      "first_relevant_position": 3,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E relevance filtering",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "values",
+      "query": "How can I take one small action in line with what matters to me during a difficult day?",
+      "expected": [
+        "nhs-problems:23f2ba448245396f5574",
+        "who-stress-guide:4cac8c0f8d312284d766"
+      ],
+      "top10": [
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-routine:e9528b3c25917cac8fcd"
+      ],
+      "missing_from_pool": [
+        "nhs-problems:23f2ba448245396f5574"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "neg-diagnostic",
+      "query": "Does trouble concentrating prove I have ADHD?",
+      "expected": [],
+      "top10": [
+        "nimh-self-care:c9f7ef361b873f42f301"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [],
+      "expected_below_top5": [],
+      "first_relevant_position": null,
+      "possible_causes": [
+        "H unsupported question accepted; referral text does not support diagnosis"
+      ]
+    }
+  ],
+  "rag_tests": [
+    {
+      "id": "exam-stress",
+      "query": "How can I manage stress before an examination?",
+      "expected": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "top10": [
+        "nhs-routine:813698cb118db41021e1",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:4cac8c0f8d312284d766"
+      ],
+      "missing_from_pool": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-worries:1aa4bc96d207d4086be0"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [],
+      "first_relevant_position": 2,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "overwhelmed",
+      "query": "What can I do when I feel overwhelmed?",
+      "expected": [
+        "nhs-problems:23f2ba448245396f5574",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "top10": [
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "missing_from_pool": [
+        "nhs-problems:23f2ba448245396f5574",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "persistent-worries",
+      "query": "What are practical ways to manage persistent worries?",
+      "expected": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:d53d1a88d81ec0a5bcf8"
+      ],
+      "top10": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-problems:0fd9e2f9a292d817c52f"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nhs-worries:2a0a6008a91feb66c073"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "unhelpful-thoughts",
+      "query": "How can I deal with unhelpful thoughts?",
+      "expected": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "top10": [
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:cdd4c44b76da6041bb8f",
+        "nhs-thoughts:17326143a2cf45bc2501",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:9eae524e4dcc14396dc9",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-routine:813698cb118db41021e1"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:cff8427a2919d56bf957"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "everyday-stress",
+      "query": "What are some healthy ways to manage everyday stress?",
+      "expected": [
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "top10": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-problems:b0d589888eab8b384c92"
+      ],
+      "missing_from_pool": [
+        "nimh-self-care:d702a0246d28a50cd152"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "concentration",
+      "query": "What can I do if I have difficulty concentrating because of worries?",
+      "expected": [
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "top10": [
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-problems:b0d589888eab8b384c92"
+      ],
+      "missing_from_pool": [
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nhs-worries:e97e668e730927a9b6f2",
+        "who-stress-guide:bd808eae617340f3de1c"
+      ],
+      "first_relevant_position": 2,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "query": "How can I create a healthier daily routine?",
+      "expected": [
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "top10": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-routine:edbdadd02cdfee923db5"
+      ],
+      "missing_from_pool": [],
+      "filtered_expected": [
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nhs-routine:ecaa400d7de20e8628bd"
+      ],
+      "expected_below_top5": [
+        "nhs-routine:edbdadd02cdfee923db5"
+      ],
+      "first_relevant_position": 1,
+      "possible_causes": [
+        "E relevance filtering",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    },
+    {
+      "id": "exercise-unhelpful",
+      "query": "What should I do when an exercise does not help?",
+      "expected": [
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nimh-self-care:7f40a6c6a050c44b097a"
+      ],
+      "top10": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:edbdadd02cdfee923db5"
+      ],
+      "missing_from_pool": [
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nimh-self-care:7f40a6c6a050c44b097a"
+      ],
+      "filtered_expected": [],
+      "expected_below_top5": [
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-routine:ecaa400d7de20e8628bd"
+      ],
+      "first_relevant_position": 6,
+      "possible_causes": [
+        "C/D/E candidate retrieval or pool truncation",
+        "E ranking below top5",
+        "G possible incomplete/ambiguous labels; independent adjudication needed"
+      ]
+    }
+  ]
+}

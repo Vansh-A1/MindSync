@@ -1,0 +1,26 @@
+{
+  "conditions": "Sequential fresh CPU processes, cached local weights, includes imports and first inference; OS file cache may be warm. Download time excluded. RSS includes Python/Torch/library overhead; parameter bytes are not total memory.",
+  "models": [
+    {
+      "model": "minilm",
+      "fresh_process_import_load_first_inference_seconds": 1.9979227888397872,
+      "rss_after_mib": 492.9453125,
+      "peak_rss_mib": 492.9453125,
+      "parameter_mib": 86.64404296875
+    },
+    {
+      "model": "reranker",
+      "fresh_process_import_load_first_inference_seconds": 1.9644692428410053,
+      "rss_after_mib": 494.10546875,
+      "peak_rss_mib": 494.10546875,
+      "parameter_mib": 86.64551162719727
+    },
+    {
+      "model": "bge",
+      "fresh_process_import_load_first_inference_seconds": 1.9750639721751213,
+      "rss_after_mib": 534.35546875,
+      "peak_rss_mib": 534.35546875,
+      "parameter_mib": 127.25830078125
+    }
+  ]
+}

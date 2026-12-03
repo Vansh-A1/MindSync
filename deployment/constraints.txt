@@ -1,0 +1,2 @@
+# Keep the tested CPU runtime; do not download CUDA libraries on the free host.
+torch==2.10.0+cpu

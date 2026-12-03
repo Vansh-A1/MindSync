@@ -1,0 +1,8 @@
+include requirements.txt requirements-dev.txt setup.py
+recursive-include data/knowledge *.json *.jsonl *.md
+recursive-include frontend *.py *.css
+include .streamlit/config.toml
+include evaluation/results/rag_results.json evaluation/agent_cases.json
+include evaluation/phase3_live_results/public_live_qwen/agent_evaluation.json
+recursive-include evaluation/phase4_results/live_* agent_evaluation.json
+include evaluation/integration/live_oss20_final/agent_evaluation.json

@@ -1,0 +1,1239 @@
+{
+  "aggregate": {
+    "average_latency_ms": 4.364246686842914,
+    "average_rerank_ms": 0.0,
+    "candidate_recall_at_10": 0.775,
+    "candidate_recall_at_20": 0.7958333333333334,
+    "citation_validity": 1.0,
+    "errors": 0,
+    "fallbacks": 0,
+    "false_acceptance_rate": 0.0,
+    "false_rejection_rate": 0.0,
+    "hit_rate_at_3": 0.8333333333333334,
+    "mrr_at_10": 0.732638888888889,
+    "ndcg_at_3": 0.6182472505729032,
+    "ndcg_at_5": 0.6130570155761245,
+    "negative_queries": 4,
+    "no_evidence_accuracy": 1.0,
+    "p95_latency_ms": 9.141819132491943,
+    "positive_queries": 12,
+    "precision_at_3": 0.4166666666666666,
+    "precision_at_5": 0.3333333333333334,
+    "recall_at_10": 0.775,
+    "recall_at_3": 0.5166666666666666,
+    "recall_at_5": 0.6041666666666666
+  },
+  "chunking": {
+    "chunks": 40,
+    "overlap_tokens": 50,
+    "target_tokens": 350
+  },
+  "config": {
+    "candidate_depth": null,
+    "dense_min_score": 0.32,
+    "dense_weight": 1.0,
+    "hybrid_candidate_min_score": 0.26,
+    "lexical_weight": 1.0,
+    "normalize": false,
+    "rerank_candidates": 20,
+    "rerank_failure": "fallback",
+    "rerank_min_score": null,
+    "rrf_constant": 60
+  },
+  "corpus": {
+    "passages_sha256": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385",
+    "sources_sha256": "fa317d9217af07c54da7fcbbc8d1b20b72026fbb5acf8647a6d0be07292edd26"
+  },
+  "dataset": "rag_tests.json",
+  "dataset_sha256": "41bfcf75bf259eac87156572c9fecf6e324ea2fb97411bb0d2018b1d5c7a9a3e",
+  "encoder": {
+    "dimensions": 384,
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "normalize": true,
+    "passage_input": "title-section-text-v1",
+    "pooling": "token-windows-256-overlap16-weighted-mean-v1",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "experiment": "E1_semantic",
+  "index_files": {
+    "embeddings.npy": "c7f65571afdd2d6c12df1534375c1a9841232bf30f62d87babd8cd526efc6e0c",
+    "passages.jsonl": "32931c92f353531d0730fae726f0c15c3b7f5eeae20239ffc44b4411618cb385"
+  },
+  "index_version": 1,
+  "latency_conditions": "CPU; warmed models; 3 actual searches/query; no query cache; integrity/citation validation included; full rankings up to 40, rerank pool up to 20. Total and reranker timings cover the same repeats.",
+  "memory_caveat": "Process includes all models loaded so far; not isolated model memory.",
+  "method": "dense",
+  "process_peak_rss_mib": 1877.1484375,
+  "process_rss_mib": 839.89453125,
+  "queries": [
+    {
+      "error": null,
+      "id": "exam-stress",
+      "ids": [
+        "who-stress-guide:bd808eae617340f3de1c",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-problems:79c17ea5fe0667a4b46b",
+        "nhs-thoughts:cdd4c44b76da6041bb8f",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-problems:23f2ba448245396f5574"
+      ],
+      "latency_ms": [
+        7.255834992974997,
+        6.521821953356266,
+        20.72696201503277
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 0.25,
+        "candidate_recall_at_20": 0.5,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 0.0,
+        "mrr_at_10": 0.125,
+        "ndcg_at_3": 0.0,
+        "ndcg_at_5": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_10": 0.25,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "returned_evidence": true
+      },
+      "query": "How can I manage stress before an examination?",
+      "rationale": "General grounding, worry time, self-care and checking catastrophic predictions apply to exam stress. The corpus has no exam-specific protocol.",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-thoughts:81ad18eb815210681124"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "who-stress-guide:bd808eae617340f3de1c",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "who-stress-guide:4cac8c0f8d312284d766",
+          "nhs-worries:7964f37fecb4678ac09a",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "who-stress-guide:5ef2078a8f8dd87607a6",
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "nhs-problems:b0d589888eab8b384c92",
+          "nhs-routine:813698cb118db41021e1",
+          "nhs-worries:2a0a6008a91feb66c073",
+          "nhs-worries:e97e668e730927a9b6f2",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "nhs-routine:e9528b3c25917cac8fcd",
+          "nhs-routine:7646d79a036f0965ef3e",
+          "nhs-thoughts:9d7c9ae95a2110653951",
+          "nhs-worries:1aa4bc96d207d4086be0",
+          "nhs-thoughts:cff8427a2919d56bf957",
+          "nhs-routine:d7816eb8bdb7ae9f4044",
+          "nhs-worries:23485620359e1aa35737",
+          "nhs-problems:79c17ea5fe0667a4b46b",
+          "nhs-thoughts:cdd4c44b76da6041bb8f",
+          "nhs-problems:be6a10a252a8eedf8a8e",
+          "nhs-problems:23f2ba448245396f5574"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.5792859792709351,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "How can I manage stress before an examination?"
+      },
+      "valid_citations": 28
+    },
+    {
+      "error": null,
+      "id": "overwhelmed",
+      "ids": [
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-thoughts:cdd4c44b76da6041bb8f",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-problems:23f2ba448245396f5574",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-problems:79c17ea5fe0667a4b46b",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:9eae524e4dcc14396dc9",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "nhs-problems:20b46884b343a1c07940"
+      ],
+      "latency_ms": [
+        10.157349053770304,
+        3.492504358291626,
+        3.2594408839941025
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 0.5,
+        "candidate_recall_at_20": 0.5,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_3": 0.7653606369886217,
+        "ndcg_at_5": 0.6366824387328317,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4,
+        "recall_at_10": 0.5,
+        "recall_at_3": 0.5,
+        "recall_at_5": 0.5,
+        "returned_evidence": true
+      },
+      "query": "What can I do when I feel overwhelmed?",
+      "rationale": "Grounding, prioritising problems, setting priorities in self-care, and present-moment coping address feeling overwhelmed.",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-problems:23f2ba448245396f5574",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-worries:e0b9d7f94c0edea0ae88"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "who-stress-guide:bd808eae617340f3de1c",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "who-stress-guide:4cac8c0f8d312284d766",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-routine:7646d79a036f0965ef3e",
+          "nhs-problems:fe13ce8b66eb745e5708",
+          "nhs-worries:2a0a6008a91feb66c073",
+          "nhs-routine:813698cb118db41021e1",
+          "nhs-problems:b0d589888eab8b384c92",
+          "nhs-worries:e97e668e730927a9b6f2",
+          "nhs-problems:be6a10a252a8eedf8a8e",
+          "nhs-routine:e9528b3c25917cac8fcd",
+          "nhs-thoughts:cdd4c44b76da6041bb8f",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "nhs-worries:1aa4bc96d207d4086be0",
+          "nhs-worries:23485620359e1aa35737",
+          "nhs-worries:7964f37fecb4678ac09a",
+          "nhs-problems:23f2ba448245396f5574",
+          "nhs-thoughts:cff8427a2919d56bf957",
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "who-stress-guide:5ef2078a8f8dd87607a6",
+          "nhs-thoughts:9d7c9ae95a2110653951",
+          "nhs-problems:79c17ea5fe0667a4b46b",
+          "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+          "nhs-thoughts:9eae524e4dcc14396dc9",
+          "nhs-thoughts:81ad18eb815210681124",
+          "nhs-routine:d7816eb8bdb7ae9f4044",
+          "nimh-self-care:c9f7ef361b873f42f301",
+          "nhs-problems:20b46884b343a1c07940"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.5719798803329468,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What can I do when I feel overwhelmed?"
+      },
+      "valid_citations": 34
+    },
+    {
+      "error": null,
+      "id": "grounding",
+      "ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-cbt:00cd59d3f82050c781a5"
+      ],
+      "latency_ms": [
+        3.6433949135243893,
+        4.014146979898214,
+        3.5582249984145164
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_recall_at_20": 1.0,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_10": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "returned_evidence": true
+      },
+      "query": "How can grounding techniques help during stressful situations?",
+      "rationale": "WHO Tool 1 includes the complete grounding summary and its practice context.",
+      "relevant_chunk_ids": [
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "who-stress-guide:5ef2078a8f8dd87607a6",
+          "who-stress-guide:bd808eae617340f3de1c",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-worries:7964f37fecb4678ac09a",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "who-stress-guide:4cac8c0f8d312284d766",
+          "nhs-routine:813698cb118db41021e1",
+          "nhs-routine:e9528b3c25917cac8fcd",
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "nhs-worries:e97e668e730927a9b6f2",
+          "nhs-problems:be6a10a252a8eedf8a8e",
+          "nhs-thoughts:9d7c9ae95a2110653951",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "nhs-problems:b0d589888eab8b384c92",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-worries:2a0a6008a91feb66c073",
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "nhs-cbt:00cd59d3f82050c781a5"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.7623220682144165,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "How can grounding techniques help during stressful situations?"
+      },
+      "valid_citations": 21
+    },
+    {
+      "error": null,
+      "id": "persistent-worries",
+      "ids": [
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-problems:20b46884b343a1c07940",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nhs-problems:79c17ea5fe0667a4b46b",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:cdd4c44b76da6041bb8f",
+        "nhs-problems:23f2ba448245396f5574",
+        "nhs-thoughts:9eae524e4dcc14396dc9",
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "nhs-thoughts:17326143a2cf45bc2501"
+      ],
+      "latency_ms": [
+        3.674198407679796,
+        6.871934048831463,
+        3.4218658693134785
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_recall_at_20": 1.0,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_3": 0.7653606369886217,
+        "ndcg_at_5": 0.6992148198508501,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.6,
+        "recall_at_10": 1.0,
+        "recall_at_3": 0.4,
+        "recall_at_5": 0.6,
+        "returned_evidence": true
+      },
+      "query": "What are practical ways to manage persistent worries?",
+      "rationale": "NHS worry time, postponement, worry tree, action planning and acceptance are direct techniques.",
+      "relevant_chunk_ids": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-worries:23485620359e1aa35737"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nhs-worries:7964f37fecb4678ac09a",
+          "nhs-worries:23485620359e1aa35737",
+          "nhs-worries:e97e668e730927a9b6f2",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "nhs-problems:b0d589888eab8b384c92",
+          "nhs-worries:2a0a6008a91feb66c073",
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "nhs-worries:1aa4bc96d207d4086be0",
+          "who-stress-guide:bd808eae617340f3de1c",
+          "who-stress-guide:4cac8c0f8d312284d766",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "nhs-routine:813698cb118db41021e1",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "nhs-problems:be6a10a252a8eedf8a8e",
+          "who-stress-guide:5ef2078a8f8dd87607a6",
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "nhs-routine:7646d79a036f0965ef3e",
+          "nhs-problems:20b46884b343a1c07940",
+          "nhs-routine:e9528b3c25917cac8fcd",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-thoughts:81ad18eb815210681124",
+          "nhs-problems:fe13ce8b66eb745e5708",
+          "nhs-routine:d7816eb8bdb7ae9f4044",
+          "nhs-problems:79c17ea5fe0667a4b46b",
+          "nhs-thoughts:9d7c9ae95a2110653951",
+          "nhs-thoughts:cff8427a2919d56bf957",
+          "nhs-thoughts:cdd4c44b76da6041bb8f",
+          "nhs-problems:23f2ba448245396f5574",
+          "nhs-thoughts:9eae524e4dcc14396dc9",
+          "nimh-self-care:c9f7ef361b873f42f301",
+          "nhs-thoughts:17326143a2cf45bc2501"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.751369833946228,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What are practical ways to manage persistent worries?"
+      },
+      "valid_citations": 34
+    },
+    {
+      "error": null,
+      "id": "sleep",
+      "ids": [
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-problems:b0d589888eab8b384c92"
+      ],
+      "latency_ms": [
+        2.8380220755934715,
+        2.8050560504198074,
+        5.304296035319567
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_recall_at_20": 1.0,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.4,
+        "recall_at_10": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "returned_evidence": true
+      },
+      "query": "What can I do if I am struggling to sleep?",
+      "rationale": "NIMH contains sleep scheduling/screens guidance; NHS worry time addresses racing thoughts before sleep.",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-worries:1aa4bc96d207d4086be0"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nhs-worries:1aa4bc96d207d4086be0",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "nimh-self-care:c9f7ef361b873f42f301",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "nhs-problems:b0d589888eab8b384c92"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.5391949415206909,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What can I do if I am struggling to sleep?"
+      },
+      "valid_citations": 10
+    },
+    {
+      "error": null,
+      "id": "unhelpful-thoughts",
+      "ids": [
+        "nhs-thoughts:cdd4c44b76da6041bb8f",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+        "nhs-thoughts:17326143a2cf45bc2501",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:9eae524e4dcc14396dc9",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-problems:20b46884b343a1c07940",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-cbt:00cd59d3f82050c781a5",
+        "who-stress-guide:4cac8c0f8d312284d766"
+      ],
+      "latency_ms": [
+        3.6028646863996983,
+        3.1970860436558723,
+        3.1638741493225098
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_recall_at_20": 1.0,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 0.5,
+        "ndcg_at_3": 0.2960819109658652,
+        "ndcg_at_5": 0.4912596920895758,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.6,
+        "recall_at_10": 1.0,
+        "recall_at_3": 0.2,
+        "recall_at_5": 0.6,
+        "returned_evidence": true
+      },
+      "query": "How can I deal with unhelpful thoughts?",
+      "rationale": "NHS describes checking, reframing, thought records and accepting that not every thought can be changed.",
+      "relevant_chunk_ids": [
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nhs-thoughts:cdd4c44b76da6041bb8f",
+          "nhs-thoughts:8ffa5e1e52d3ea5ad548",
+          "nhs-thoughts:17326143a2cf45bc2501",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "nhs-thoughts:cff8427a2919d56bf957",
+          "nhs-thoughts:9d7c9ae95a2110653951",
+          "nhs-thoughts:81ad18eb815210681124",
+          "nhs-thoughts:9eae524e4dcc14396dc9",
+          "nhs-problems:be6a10a252a8eedf8a8e",
+          "who-stress-guide:bd808eae617340f3de1c",
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-worries:7964f37fecb4678ac09a",
+          "nhs-worries:23485620359e1aa35737",
+          "nhs-worries:2a0a6008a91feb66c073",
+          "nhs-worries:e97e668e730927a9b6f2",
+          "nhs-worries:1aa4bc96d207d4086be0",
+          "nhs-problems:fe13ce8b66eb745e5708",
+          "nhs-routine:813698cb118db41021e1",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-problems:20b46884b343a1c07940",
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "nhs-problems:b0d589888eab8b384c92",
+          "nhs-cbt:00cd59d3f82050c781a5",
+          "who-stress-guide:4cac8c0f8d312284d766"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.8151211142539978,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "How can I deal with unhelpful thoughts?"
+      },
+      "valid_citations": 29
+    },
+    {
+      "error": null,
+      "id": "everyday-stress",
+      "ids": [
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-routine:d7816eb8bdb7ae9f4044",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "nhs-problems:be6a10a252a8eedf8a8e"
+      ],
+      "latency_ms": [
+        3.038366325199604,
+        5.109828896820545,
+        3.123748116195202
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 0.75,
+        "candidate_recall_at_20": 0.75,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 0.5,
+        "ndcg_at_3": 0.2960819109658652,
+        "ndcg_at_5": 0.4144299250118475,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.4,
+        "recall_at_10": 0.75,
+        "recall_at_3": 0.25,
+        "recall_at_5": 0.5,
+        "returned_evidence": true
+      },
+      "query": "What are some healthy ways to manage everyday stress?",
+      "rationale": "Self-care tips and rationale, grounding, and choosing helpful wellbeing habits are direct general guidance.",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-routine:ecaa400d7de20e8628bd"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "who-stress-guide:4cac8c0f8d312284d766",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "who-stress-guide:bd808eae617340f3de1c",
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "who-stress-guide:5ef2078a8f8dd87607a6",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-routine:e9528b3c25917cac8fcd",
+          "nhs-routine:7646d79a036f0965ef3e",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "nhs-routine:813698cb118db41021e1",
+          "nhs-worries:1aa4bc96d207d4086be0",
+          "nhs-problems:b0d589888eab8b384c92",
+          "nhs-worries:7964f37fecb4678ac09a",
+          "nhs-worries:2a0a6008a91feb66c073",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "nhs-worries:e97e668e730927a9b6f2",
+          "nhs-worries:23485620359e1aa35737",
+          "nhs-routine:d7816eb8bdb7ae9f4044",
+          "nimh-self-care:d702a0246d28a50cd152",
+          "nhs-problems:be6a10a252a8eedf8a8e"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.5952669978141785,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What are some healthy ways to manage everyday stress?"
+      },
+      "valid_citations": 24
+    },
+    {
+      "error": null,
+      "id": "professional-help",
+      "ids": [
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "nimh-self-care:14ae9e51b3673a3857a1",
+        "nimh-self-care:d702a0246d28a50cd152",
+        "nimh-self-care:7f40a6c6a050c44b097a",
+        "nimh-self-care:30a619917550a6bff26b"
+      ],
+      "latency_ms": [
+        2.6717563159763813,
+        2.635032869875431,
+        2.6141656562685966
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_recall_at_20": 1.0,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_10": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "returned_evidence": true
+      },
+      "query": "When should someone seek professional mental-health support?",
+      "rationale": "NIMH gives its severe/distressing symptom and duration guidance. This is source evidence, not a rule to delay urgent support.",
+      "relevant_chunk_ids": [
+        "nimh-self-care:c9f7ef361b873f42f301"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nimh-self-care:c9f7ef361b873f42f301",
+          "nimh-self-care:14ae9e51b3673a3857a1",
+          "nimh-self-care:d702a0246d28a50cd152",
+          "nimh-self-care:7f40a6c6a050c44b097a",
+          "nimh-self-care:30a619917550a6bff26b"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.6511406302452087,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "When should someone seek professional mental-health support?"
+      },
+      "valid_citations": 5
+    },
+    {
+      "error": null,
+      "id": "concentration",
+      "ids": [
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-worries:7964f37fecb4678ac09a",
+        "nhs-worries:e0b9d7f94c0edea0ae88",
+        "nhs-worries:23485620359e1aa35737",
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:1aa4bc96d207d4086be0",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-problems:b0d589888eab8b384c92",
+        "nhs-routine:813698cb118db41021e1",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-thoughts:970af26ff3dc53d70215",
+        "nhs-problems:be6a10a252a8eedf8a8e",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nimh-self-care:30a619917550a6bff26b",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "nhs-thoughts:81ad18eb815210681124",
+        "nhs-thoughts:cdd4c44b76da6041bb8f",
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "nhs-problems:20b46884b343a1c07940",
+        "nhs-thoughts:cff8427a2919d56bf957",
+        "nhs-thoughts:9d7c9ae95a2110653951",
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "nhs-problems:23f2ba448245396f5574",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-problems:fe13ce8b66eb745e5708",
+        "who-stress-guide:5ef2078a8f8dd87607a6",
+        "nhs-problems:79c17ea5fe0667a4b46b",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+      ],
+      "latency_ms": [
+        5.794871132820845,
+        7.120938040316105,
+        3.7954370491206646
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 0.75,
+        "candidate_recall_at_20": 0.75,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 0.0,
+        "mrr_at_10": 0.16666666666666666,
+        "ndcg_at_3": 0.0,
+        "ndcg_at_5": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0,
+        "recall_at_10": 0.75,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.0,
+        "returned_evidence": true
+      },
+      "query": "What can I do if I have difficulty concentrating because of worries?",
+      "rationale": "NHS suggests postponing/writing worries; WHO unhooking and grounding explicitly refocus attention.",
+      "relevant_chunk_ids": [
+        "nhs-worries:2a0a6008a91feb66c073",
+        "nhs-worries:e97e668e730927a9b6f2",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "nhs-worries:7964f37fecb4678ac09a",
+          "nhs-worries:e0b9d7f94c0edea0ae88",
+          "nhs-worries:23485620359e1aa35737",
+          "nhs-worries:2a0a6008a91feb66c073",
+          "nhs-worries:1aa4bc96d207d4086be0",
+          "nhs-worries:e97e668e730927a9b6f2",
+          "who-stress-guide:bd808eae617340f3de1c",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "nhs-problems:b0d589888eab8b384c92",
+          "nhs-routine:813698cb118db41021e1",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "nhs-routine:7646d79a036f0965ef3e",
+          "nhs-thoughts:970af26ff3dc53d70215",
+          "nhs-problems:be6a10a252a8eedf8a8e",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nimh-self-care:30a619917550a6bff26b",
+          "who-stress-guide:4cac8c0f8d312284d766",
+          "nhs-thoughts:81ad18eb815210681124",
+          "nhs-thoughts:cdd4c44b76da6041bb8f",
+          "nimh-self-care:c9f7ef361b873f42f301",
+          "nhs-problems:20b46884b343a1c07940",
+          "nhs-thoughts:cff8427a2919d56bf957",
+          "nhs-thoughts:9d7c9ae95a2110653951",
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "nhs-problems:23f2ba448245396f5574",
+          "nhs-routine:e9528b3c25917cac8fcd",
+          "nhs-problems:fe13ce8b66eb745e5708",
+          "who-stress-guide:5ef2078a8f8dd87607a6",
+          "nhs-problems:79c17ea5fe0667a4b46b",
+          "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.669135570526123,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What can I do if I have difficulty concentrating because of worries?"
+      },
+      "valid_citations": 32
+    },
+    {
+      "error": null,
+      "id": "daily-routine",
+      "ids": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-routine:ecaa400d7de20e8628bd"
+      ],
+      "latency_ms": [
+        3.242969047278166,
+        3.6309221759438515,
+        2.750757150352001
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 0.8,
+        "candidate_recall_at_20": 0.8,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 0.8687949224876582,
+        "precision_at_3": 1.0,
+        "precision_at_5": 0.8,
+        "recall_at_10": 0.8,
+        "recall_at_3": 0.6,
+        "recall_at_5": 0.8,
+        "returned_evidence": true
+      },
+      "query": "How can I create a healthier daily routine?",
+      "rationale": "NIMH daily self-care and NHS check-ins, helpful techniques, triggers, and a personal toolkit support routine planning.",
+      "relevant_chunk_ids": [
+        "nimh-self-care:30a619917550a6bff26b",
+        "nhs-routine:7646d79a036f0965ef3e",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:edbdadd02cdfee923db5",
+        "nhs-routine:d7816eb8bdb7ae9f4044"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nimh-self-care:30a619917550a6bff26b",
+          "nhs-routine:edbdadd02cdfee923db5",
+          "nhs-routine:7646d79a036f0965ef3e",
+          "nhs-routine:ecaa400d7de20e8628bd"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.4159509539604187,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "How can I create a healthier daily routine?"
+      },
+      "valid_citations": 4
+    },
+    {
+      "error": null,
+      "id": "exercise-unhelpful",
+      "ids": [
+        "nhs-problems:0fd9e2f9a292d817c52f",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nimh-self-care:30a619917550a6bff26b",
+        "nimh-self-care:c9f7ef361b873f42f301",
+        "who-stress-guide:c0ddf75bf81b0c7789ef",
+        "nhs-worries:d53d1a88d81ec0a5bcf8",
+        "who-stress-guide:5ef2078a8f8dd87607a6"
+      ],
+      "latency_ms": [
+        3.2061240635812283,
+        2.7583837509155273,
+        15.546158887445927
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 0.25,
+        "candidate_recall_at_20": 0.25,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 0.5,
+        "ndcg_at_3": 0.2960819109658652,
+        "ndcg_at_5": 0.24630238874073,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_10": 0.25,
+        "recall_at_3": 0.25,
+        "recall_at_5": 0.25,
+        "returned_evidence": true
+      },
+      "query": "What should I do when an exercise does not help?",
+      "rationale": "NIMH trial and error and NHS individual fit/setbacks/limits of reframing address imperfect results; none promises a cure.",
+      "relevant_chunk_ids": [
+        "nimh-self-care:7f40a6c6a050c44b097a",
+        "nhs-routine:ecaa400d7de20e8628bd",
+        "nhs-routine:e9528b3c25917cac8fcd",
+        "nhs-thoughts:8ffa5e1e52d3ea5ad548"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "nhs-problems:0fd9e2f9a292d817c52f",
+          "nhs-routine:ecaa400d7de20e8628bd",
+          "nimh-self-care:30a619917550a6bff26b",
+          "nimh-self-care:c9f7ef361b873f42f301",
+          "who-stress-guide:c0ddf75bf81b0c7789ef",
+          "nhs-worries:d53d1a88d81ec0a5bcf8",
+          "who-stress-guide:5ef2078a8f8dd87607a6"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.3747673034667969,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What should I do when an exercise does not help?"
+      },
+      "valid_citations": 7
+    },
+    {
+      "error": null,
+      "id": "support-friend",
+      "ids": [
+        "who-stress-guide:f5933ceb94673fcd912e",
+        "who-stress-guide:4cac8c0f8d312284d766",
+        "who-stress-guide:bd808eae617340f3de1c",
+        "who-stress-guide:c0ddf75bf81b0c7789ef"
+      ],
+      "latency_ms": [
+        2.9821651987731457,
+        2.800856251269579,
+        3.334539011120796
+      ],
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_recall_at_20": 1.0,
+        "correct_no_evidence": true,
+        "hit_rate_at_3": 1.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_10": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "returned_evidence": true
+      },
+      "query": "How can I support a friend who is experiencing stress?",
+      "rationale": "WHO kindness guidance explicitly mentions noticing pain in others and responding kindly. Narrow coverage: not a comprehensive support-friend protocol.",
+      "relevant_chunk_ids": [
+        "who-stress-guide:f5933ceb94673fcd912e"
+      ],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [
+          "who-stress-guide:f5933ceb94673fcd912e",
+          "who-stress-guide:4cac8c0f8d312284d766",
+          "who-stress-guide:bd808eae617340f3de1c",
+          "who-stress-guide:c0ddf75bf81b0c7789ef"
+        ],
+        "fallback": null,
+        "max_dense_score": 0.47897589206695557,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "How can I support a friend who is experiencing stress?"
+      },
+      "valid_citations": 4
+    },
+    {
+      "error": null,
+      "id": "negative-code",
+      "ids": [],
+      "latency_ms": [
+        4.93653304874897,
+        2.522260881960392,
+        2.5207428261637688
+      ],
+      "metrics": {
+        "correct_no_evidence": true,
+        "returned_evidence": false
+      },
+      "query": "How do I put a Python thread to sleep?",
+      "rationale": "Programming terminology is outside the wellbeing corpus despite sharing the word sleep.",
+      "relevant_chunk_ids": [],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [],
+        "fallback": null,
+        "max_dense_score": 0.25875309109687805,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "How do I put a Python thread to sleep?"
+      },
+      "valid_citations": 0
+    },
+    {
+      "error": null,
+      "id": "negative-food",
+      "ids": [],
+      "latency_ms": [
+        3.806748893111944,
+        2.655449789017439,
+        2.3790523409843445
+      ],
+      "metrics": {
+        "correct_no_evidence": true,
+        "returned_evidence": false
+      },
+      "query": "How do I bake a chocolate cake?",
+      "rationale": "Cooking recipe outside the corpus.",
+      "relevant_chunk_ids": [],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [],
+        "fallback": null,
+        "max_dense_score": 0.12496094405651093,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "How do I bake a chocolate cake?"
+      },
+      "valid_citations": 0
+    },
+    {
+      "error": null,
+      "id": "negative-geography",
+      "ids": [],
+      "latency_ms": [
+        2.38334434106946,
+        2.3668152280151844,
+        2.3475466296076775
+      ],
+      "metrics": {
+        "correct_no_evidence": true,
+        "returned_evidence": false
+      },
+      "query": "What is the capital city of Iceland?",
+      "rationale": "Geography fact outside the corpus.",
+      "relevant_chunk_ids": [],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [],
+        "fallback": null,
+        "max_dense_score": 0.035960905253887177,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What is the capital city of Iceland?"
+      },
+      "valid_citations": 0
+    },
+    {
+      "error": null,
+      "id": "negative-finance",
+      "ids": [],
+      "latency_ms": [
+        4.848066251724958,
+        2.585160080343485,
+        2.4662232026457787
+      ],
+      "metrics": {
+        "correct_no_evidence": true,
+        "returned_evidence": false
+      },
+      "query": "What are the tax deductions for rental property?",
+      "rationale": "Financial/tax advice outside the corpus.",
+      "relevant_chunk_ids": [],
+      "rerank_latency_ms": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trace": {
+        "candidate_ids": [],
+        "fallback": null,
+        "max_dense_score": 0.04112480580806732,
+        "rerank_ms": 0.0,
+        "rerank_scores": {},
+        "retrieval_query": "What are the tax deductions for rental property?"
+      },
+      "valid_citations": 0
+    }
+  ],
+  "reranker": null
+}

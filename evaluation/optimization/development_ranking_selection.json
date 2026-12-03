@@ -1,0 +1,33 @@
+{
+  "config": {
+    "candidate_depth": 20,
+    "dense_min_score": 0.0,
+    "dense_weight": 0.6,
+    "hybrid_candidate_min_score": null,
+    "lexical_weight": 0.4,
+    "normalize": false,
+    "rerank_candidates": 20,
+    "rerank_failure": "fallback",
+    "rerank_min_score": null,
+    "rrf_constant": 60
+  },
+  "dataset_sha256": "d0db0dca47e117b1f958f16c41b7de15c0af5f2ce7545112b7142f512327fbdd",
+  "encoder": {
+    "dimensions": 384,
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "normalize": true,
+    "passage_input": "title-section-text-v1",
+    "pooling": "token-windows-256-overlap16-weighted-mean-v1",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "objective": "max nDCG@3, then Recall@5, MRR@10; latency breaks exact ties",
+  "ranking_winner": "E5b_broad_rerank",
+  "reranker": {
+    "activation": "identity-logits",
+    "long_passages": "512-token-pair-windows-overlap32-max-v1",
+    "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "pair_input": "query-title-section-text-v1",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+  },
+  "weighted": "W60_D20"
+}
